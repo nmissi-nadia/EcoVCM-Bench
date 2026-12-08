@@ -1,0 +1,100 @@
+{
+  "sequence": "uav0000145_00000_v",
+  "codec": "H264",
+  "value": 28,
+  "windows": [
+    {
+      "state": "nocuda",
+      "rep": 0,
+      "idle_w": 12.958233367491252,
+      "idle_pstate": 8,
+      "k": 20,
+      "wall_s": 0.4738167490000933,
+      "gpu_net_j": 0.0,
+      "gpu_net_w": 0.0,
+      "gpu_mean_w": 12.965569982727883,
+      "gpu_util_mean_pct": 0.0,
+      "pstate_end": 8,
+      "sm_mhz": 300.0
+    },
+    {
+      "state": "nocuda",
+      "rep": 1,
+      "idle_w": 12.958233367491252,
+      "idle_pstate": 8,
+      "k": 23,
+      "wall_s": 0.4203704700000799,
+      "gpu_net_j": 0.0,
+      "gpu_net_w": 0.0,
+      "gpu_mean_w": 12.872244358906638,
+      "gpu_util_mean_pct": 0.0,
+      "pstate_end": 8,
+      "sm_mhz": 300.0
+    },
+    {
+      "state": "nocuda",
+      "rep": 2,
+      "idle_w": 12.958233367491252,
+      "idle_pstate": 8,
+      "k": 23,
+      "wall_s": 0.4247262899998532,
+      "gpu_net_j": 0.0,
+      "gpu_net_w": 0.0,
+      "gpu_mean_w": 12.91647420781173,
+      "gpu_util_mean_pct": 0.0,
+      "pstate_end": 8,
+      "sm_mhz": 300.0
+    },
+    {
+      "state": "cuda",
+      "rep": 0,
+      "idle_w": 30.500996846042636,
+      "idle_pstate": 0,
+      "k": 23,
+      "wall_s": 0.42487557399999787,
+      "gpu_net_j": 0.13290500987584833,
+      "gpu_net_w": 0.3128092505403688,
+      "gpu_mean_w": 30.749019929934647,
+      "gpu_util_mean_pct": 0.0,
+      "pstate_end": 0,
+      "sm_mhz": 585.0
+    },
+    {
+      "state": "cuda",
+      "rep": 1,
+      "idle_w": 30.500996846042636,
+      "idle_pstate": 0,
+      "k": 22,
+      "wall_s": 0.41804745599995385,
+      "gpu_net_j": 0.328425082746179,
+      "gpu_net_w": 0.785616747650332,
+      "gpu_mean_w": 30.805050584496897,
+      "gpu_util_mean_pct": 0.0,
+      "pstate_end": 0,
+      "sm_mhz": 585.0
+    },
+    {
+      "state": "cuda",
+      "rep": 2,
+      "idle_w": 30.500996846042636,
+      "idle_pstate": 0,
+      "k": 20,
+      "wall_s": 0.5112941939999018,
+      "gpu_net_j": 0.35470039569826783,
+      "gpu_net_w": 0.6937305368625718,
+      "gpu_mean_w": 31.04302523606073,
+      "gpu_util_mean_pct": 0.0,
+      "pstate_end": 0,
+      "sm_mhz": 585.0
+    }
+  ],
+  "median_net_w": {
+    "nocuda": 0.0,
+    "cuda": 0.6937305368625718
+  },
+  "criterion": "net GPU < 2.0 W pour un encodeur CPU (écrit avant calcul)",
+  "verdict": {
+    "nocuda": "sous le seuil",
+    "cuda": "sous le seuil"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "created_utc": "2026-12-08T13:44:21.666191+00:00",
+  "protocol_hash": "aac2a7de",
+  "profile": "B_recommended",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "config": {
+    "ALLOW_NPU": false,
+    "AP_IOU_THRESHOLDS": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95
+    ],
+    "CALIBRATE": true,
+    "CLASS_MODE": "visdrone6",
+    "CODECS": [
+      {
+        "encoder": "libx264",
+        "family": "conventional_video_codec",
+        "name": "H264",
+        "param": "crf",
+        "preset": "medium",
+        "values": [
+          20,
+          24,
+          28,
+          36
+        ]
+      },
+      {
+        "encoder": "libx265",
+        "family": "conventional_video_codec",
+        "name": "HEVC",
+        "param": "crf",
+        "preset": "medium",
+        "values": [
+          24,
+          32,
+          36,
+          40
+        ]
+      },
+      {
+        "encoder": "libsvtav1",
+        "extra": [
+          "-svtav1-params",
+          "lp=2"
+        ],
+        "family": "conventional_video_codec_optional",
+        "name": "AV1_SVT",
+        "param": "crf",
+        "preset": "8",
+        "values": [
+          36,
+          42,
+          54,
+          63
+        ]
+      }
+    ],
+    "CONF": 0.001,
+    "DATASET_ROOT": "/content/drive/MyDrive/EcoVCM_Colab/VisDrone",
+    "DETECTOR_DEVICE": "auto",
+    "DETECTOR_NAME": "yolov8x_dronefreak",
+    "DEVICE_PREFERENCE": [
+      "CUDA",
+      "CPU"
+    ],
+    "DEV_ONLY": false,
+    "DEV_SEQUENCES": [
+      "uav0000273_00001_v",
+      "uav0000352_05980_v"
+    ],
+    "ENERGY": {
+      "b1_acceptance_net_gpu_w": 2.0,
+      "cpu_w_per_core": 8.0,
+      "enabled": true,
+      "energy_sequences": null,
+      "idle_seconds": 30,
+      "max_replays": 100,
+      "min_window_s_codec": 10.0,
+      "min_window_s_detect": 5.0,
+      "recheck_every_s": 600,
+      "recheck_seconds": 10,
+      "sample_interval": 0.1,
+      "use_codecarbon": false
+    },
+    "FFMPEG_BIN": null,
+    "FFMPEG_EXE": null,
+    "FFPROBE_EXE": null,
+    "FPS": 30,
+    "FRAMES_PER_SEQ": 24,
+    "FRAME_STEP": 1,
+    "GOP_SIZE": null,
+    "IGNORE_IOA": 0.5,
+    "IMGSZ": 1280,
+    "KEEP_DECODED_FRAMES": false,
+    "MAX_DET": 300,
+    "MAX_SIDE": 640,
+    "MIN_AVAILABLE_GB": 1.0,
+    "MODEL_WEIGHTS": "/content/ecovcm_run_v8_T12/models/yolov8x_dronefreak.pt",
+    "NEEDS_GROUP_DECISION": false,
+    "NMS_IOU": 0.5,
+    "N_MATCH_TARGETS": 5,
+    "N_SEQUENCES": 7,
+    "OVERRIDES": {
+      "CLASS_MODE": "visdrone6",
+      "CODECS": [
+        {
+          "encoder": "libx264",
+          "family": "conventional_video_codec",
+          "name": "H264",
+          "param": "crf",
+          "preset": "medium",
+          "values": [
+            20,
+            24,
+            28,
+            36
+          ]
+        },
+        {
+          "encoder": "libx265",
+          "family": "conventional_video_codec",
+          "name": "HEVC",
+          "param": "crf",
+          "preset": "medium",
+          "values": [
+            24,
+            32,
+            36,
+            40
+          ]
+        },
+        {
+          "encoder": "libsvtav1",
+          "extra": [
+            "-svtav1-params",
+            "lp=2"
+          ],
+          "family": "conventional_video_codec_optional",
+          "name": "AV1_SVT",
+          "param": "crf",
+          "preset": "8",
+          "values": [
+            36,
+            42,
+            54,
+            63
+          ]
+        }
+      ],
+      "DETECTOR_NAME": "yolov8x_dronefreak",
+      "DEV_SEQUENCES": [
+        "uav0000273_00001_v",
+        "uav0000352_05980_v"
+      ],
+      "IMGSZ": 1280,
+      "MODEL_WEIGHTS": "/content/ecovcm_run_v8_T12/models/yolov8x_dronefreak.pt",
+      "REPS": {
+        "extra_rep_sequences": [
+          "uav0000145_00000_v",
+          "uav0000013_01073_v",
+          "uav0000239_12336_v",
+          "uav0000316_01288_v",
+          "uav0000289_06922_v",
+          "uav0000248_00001_v",
+          "uav0000143_02250_v",
+          "uav0000366_00001_v",
+          "uav0000150_02310_v",
+          "uav0000126_00001_v"
+        ],
+        "extra_reps": 2,
+        "main": 1
+      },
+      "SEQUENCE_NAMES": [
+        "uav0000145_00000_v",
+        "uav0000013_01073_v",
+        "uav0000239_12336_v",
+        "uav0000316_01288_v",
+        "uav0000289_06922_v",
+        "uav0000248_00001_v",
+        "uav0000143_02250_v",
+        "uav0000366_00001_v",
+        "uav0000150_02310_v",
+        "uav0000126_00001_v"
+      ],
+      "SPLIT": "VisDrone2019-VID-train",
+      "VCMRS": {
+        "QUALITIES": [
+          25,
+          30,
+          35,
+          40
+        ],
+        "TIMING_REPEATS": 3,
+        "TIMING_SEQS": 10
+      }
+    },
+    "PROFILE": "B_recommended",
+    "PROFILE_DESCRIPTION": "Scénario B (recommandé) : même protocole d'images que V7, grilles ÉTENDUES (calibrées avant campagne) pour atteindre l'iso-précision et calculer BD-rate, QP VCM-RS multiples, 3 répétitions de baseline sur 3 séquences. Presets H.264/HEVC supplémentaires = option (profil C).",
+    "PROJECT_DIR": "/content/ecovcm_run_v8_T12",
+    "PSEUDO_GT_CONF": 0.25,
+    "RAM_BUDGET_GB": 10.0,
+    "RAM_HARD_LIMIT_GB": 11.5,
+    "REFERENCE_CODEC": "H264",
+    "REPS": {
+      "extra_rep_sequences": [
+        "uav0000145_00000_v",
+        "uav0000013_01073_v",
+        "uav0000239_12336_v",
+        "uav0000316_01288_v",
+        "uav0000289_06922_v",
+        "uav0000248_00001_v",
+        "uav0000143_02250_v",
+        "uav0000366_00001_v",
+        "uav0000150_02310_v",
+        "uav0000126_00001_v"
+      ],
+      "extra_reps": 2,
+      "main": 1
+    },
+    "RESUME": true,
+    "SCIENTIFIC": true,
+    "SEED": 2026,
+    "SEQUENCE_NAMES": [
+      "uav0000145_00000_v",
+      "uav0000013_01073_v",
+      "uav0000239_12336_v",
+      "uav0000316_01288_v",
+      "uav0000289_06922_v",
+      "uav0000248_00001_v",
+      "uav0000143_02250_v",
+      "uav0000366_00001_v",
+      "uav0000150_02310_v",
+      "uav0000126_00001_v"
+    ],
+    "SPLIT": "VisDrone2019-VID-train",
+    "START_OFFSET": 0,
+    "STATS": {
+      "bdrate_min_points": 4,
+      "bootstrap_B": 10000,
+      "ci_level": 0.95,
+      "extrapolation": "forbidden",
+      "interp": "linear_in_log_bitrate",
+      "seed": 2026,
+      "unit": "sequence"
+    },
+    "THREADS": 2,
+    "TIMING_ONLY_RUNS": 3,
+    "USE_OPENVINO": false,
+    "VCMRS": {
+      "ALLOW_RESIZE": false,
+      "ARCHIVE": "/content/drive/MyDrive/EcoVCM_Colab/VCM-RS-clean.tar.gz",
+      "AUTO_INSTALL_MISSING": false,
+      "BASE": "/content/vcmrs_clean_repo",
+      "COMBINED_LEVELS": [
+        "combined_tools"
+      ],
+      "JOBS": 2,
+      "LEVELS": [
+        "inner_codec_only"
+      ],
+      "MIN_PSNR_DB": 18.0,
+      "PIP_DEFAULT": [
+        "nvidia-ml-py",
+        "numpy<1.24",
+        "bitstring==4.0.1",
+        "lap==0.5.13",
+        "cython_bbox==0.1.5",
+        "opencv-python-headless",
+        "pyyaml",
+        "scipy",
+        "scikit-image",
+        "tqdm",
+        "pillow",
+        "pandas",
+        "matplotlib",
+        "thop",
+        "pycocotools"
+      ],
+      "PREFER_DIR": null,
+      "QUALITIES": [
+        25,
+        30,
+        35,
+        40
+      ],
+      "TIMEOUT_S": 3600,
+      "TIMING_REPEATS": 3,
+      "TIMING_SEQS": 10,
+      "TOOL_PAIRS": null,
+      "TORCH_INDEX": "https://download.pytorch.org/whl/cu121",
+      "TORCH_SPEC": [
+        "torch==2.1.2",
+        "torchvision==0.16.2"
+      ],
+      "USE_CURRENT_PYTHON": true,
+      "VENV": "/content/vcmrs_venv"
+    }
+  },
+  "src_sha256": {
+    "ecovcm8_analysis.py": "cfdff39f3a7911679c8712b04c992f9b4f22e2ee8ed3dc48541ba881c5cda410",
+    "ecovcm8_cli.py": "177d9e469140b67faff708b791b7bf56bb201a9a226c700d8da0e9388e91ec6a",
+    "ecovcm8_config.py": "1529d40c2181774d819ec2adbb72d7d5539919274005eb9e07d65f884e196a1b",
+    "ecovcm8_content.py": "2812859f434943347b800a4db635f2c8be6caef8898f57558041a8e04954ce29",
+    "ecovcm8_cost.py": "2e367389ed5595a518d7f6ad9bd06f80c10a1631c448342b7ab5d7075ecde06d",
+    "ecovcm8_energy.py": "e0c483fce8b743ac68b765bd61cbc33527c962d12814f3d2996d4373b14adf15",
+    "ecovcm8_figures.py": "d914cfdddc1c5020bb32a465fd3acd9ea68e611cb3c7ac5fd78e082b3850197e",
+    "ecovcm8_lib.py": "0678cd72421719a3f6f9a6b740a68b6fe1cfe51c110bf32590510828e5eaf02e",
+    "ecovcm8_provenance.py": "705c0c3d2f726ad3b0dce0debd80462752e36354bbcee4350f6f17f65dcb4b3a",
+    "ecovcm8_runs.py": "7d291b44722d306459ddaad0a86ca07aa7826761cc69942762e7309785257cd6",
+    "ecovcm8_validation.py": "5fd770c4d46270f7ba7f965b21b504cea1f00beb7aac162aff126dfd75127d3e",
+    "ecovcm_component_probe.py": "337dbdc4ad33c6d6a1d52b554dd0d800ccd29693c134e8a9cfbecc05a8fc4cb1",
+    "vcmrs_tools.py": "3b32c56bfa408a6cc82818d5daca3a7d61ee68a33c2ec74dc0e115b6fa178e11"
+  },
+  "ffmpeg_version": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "ffmpeg_configure": "built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)",
+  "system_packages": "libaom-dev:amd64 3.8.2-2ubuntu0.2\nlibaom3:amd64 3.8.2-2ubuntu0.2\nlibsvtav1enc1d1:amd64 1.7.0+dfsg-2build1\nlibvpx9:amd64 1.14.0-1ubuntu2.3\nlibx264-164:amd64 2:0.164.3108+git31e19f9-1\nlibx265-199:amd64 3.5-2build1\nlibx265-dev:amd64 3.5-2build1",
+  "encoder_in_stream": {
+    "H264": "x264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - o",
+    "HEVC": "x265 (build 199) - 3.5+1-f0c1022b6:[Linux][GCC 13.2.0][64 bit] 8bit+10bit+12bit - H.265/HEVC codec - Copyright 2013-",
+    "AV1_SVT": "NON TROUVÉ dans les 30 premiers Ko"
+  },
+  "hardware": {
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "logical_cpus": 2,
+    "cpu": [
+      "Intel(R) Xeon(R) CPU @ 2.00GHz"
+    ],
+    "gpu": [
+      "Tesla T4, 580.82.07, 15360 MiB, P8"
+    ],
+    "ram_total_gb": 12.67,
+    "ram_available_gb": 10.95,
+    "disk_free_gb": 218.2
+  },
+  "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "cv2": "5.1.0",
+    "torch": "2.14.1+cu130",
+    "ultralytics": "8.4.230",
+    "skimage": "0.25.2",
+    "pycocotools": "version non exposée",
+    "psutil": "7.2.2",
+    "pynvml": "version non exposée"
+  },
+  "detector_info": {
+    "weights": "/content/ecovcm_run_v8_T12/models/yolov8x_dronefreak.pt",
+    "imgsz": 1280,
+    "conf": 0.001,
+    "nms_iou": 0.5,
+    "class_mode": "visdrone6",
+    "ultralytics": "8.4.230",
+    "attempts": [],
+    "weights_sha256": "2edaee5c0eabe2b92780e0b5fb913d572a65e3fe856368f9f1784478c3382054",
+    "torch": "2.14.1+cu130",
+    "cuda_device": "Tesla T4",
+    "backend": "pytorch",
+    "device": "cuda:0",
+    "signature": "2c922e62"
+  },
+  "energy_capabilities": {
+    "capabilities": {
+      "gpu": "Tesla T4",
+      "gpu_energy_counter": true,
+      "gpu_power_sampling": true,
+      "gpu_pstate_readable": true,
+      "gpu_clock_readable": true,
+      "gpu_note": null,
+      "cpu_rapl_readable": false,
+      "cpu_note": "interface powercap absente (fréquent dans une VM)",
+      "cpu_model_w_per_core": 8.0,
+      "scope_gpu": "carte GPU uniquement (pas le système)",
+      "scope_cpu": "RAPL MESURÉ si lisible, sinon MODÈLE secondes-CPU × W/cœur",
+      "codecarbon": {
+        "enabled": false
+      }
+    },
+    "idle_last": {
+      "idle_id": "idle_nocuda_1796680671",
+      "state": "nocuda",
+      "idle_seconds": 30.005780533000006,
+      "ts_utc": "2026-12-07T21:57:51Z",
+      "gpu_idle_w": 12.970067536553078,
+      "gpu_idle_w_sampled_mean": 13.11193545676846,
+      "gpu_pstate": 8,
+      "gpu_sm_clock_mean_mhz": 300.0,
+      "gpu_util_mean_pct": 0.0,
+      "cpu_idle_w": null,
+      "recheck": false
+    }
+  },
+  "vcmrs": {
+    "root": "/content/vcmrs_clean_repo/VCM-RS-clean",
+    "git_commit": "pas de dépôt git dans l'archive (commit NON VÉRIFIABLE)",
+    "licences": [
+      "vcmrs/EncSpatialDownsampling/models/yolov7/LICENSE.md"
+    ],
+    "licences_lues": "NON FAIT : à lire par une personne avant toute redistribution des sources ou des flux (voir docs/PREREGISTRATION_V8.md §9)"
+  }
+}

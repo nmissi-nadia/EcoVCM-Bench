@@ -1,0 +1,43 @@
+{
+  "combined_tools": {
+    "files": [
+      {
+        "file": "vcmrs/DecChromaSynthesis/models/eccv16_ycbcr_prequantized.pth",
+        "url": "https://mpeg.expert/live/nextcloud/index.php/s/HAbNqENWbbHZLaP/download/eccv16_ycbcr_prequantized.pth",
+        "md5": "95dcb12dd4bd9db157f39f926b3b1d41",
+        "size_mb": 123.2
+      },
+      {
+        "file": "vcmrs/DecChromaSynthesis/models/siggraph17_ycbcr_prequantized.pth",
+        "url": "https://mpeg.expert/live/nextcloud/index.php/s/8azwnkA22qgBZPJ/download/siggraph17_ycbcr_prequantized.pth",
+        "md5": "5b68d578440e8487fa6cb39e7e0d47d5",
+        "size_mb": 130.2
+      },
+      {
+        "file": "vcmrs/DecChromaSynthesis/models/eccv16_ycbcr.pth",
+        "url": "https://mpeg.expert/live/nextcloud/index.php/s/4393RiJTPcnatGd/download/eccv16_ycbcr.pth",
+        "md5": "40379d2fcff219be37151e55f9eacb41",
+        "size_mb": 123.1
+      },
+      {
+        "file": "vcmrs/DecChromaSynthesis/models/siggraph17_ycbcr.pth",
+        "url": "https://mpeg.expert/live/nextcloud/index.php/s/SqfCDK5kyS2EJdM/download/siggraph17_ycbcr.pth",
+        "md5": "f5ceea1c1ac5f4ff22724bbceedfe3e6",
+        "size_mb": 130.6
+      },
+      {
+        "file": "vcmrs/EncSpatialDownsampling/models/yolov7 (code)",
+        "url": "https://github.com/WongKinYiu/yolov7",
+        "md5": null,
+        "size_mb": null
+      },
+      {
+        "file": "vcmrs/EncSpatialDownsampling/models/weights/yolov7.pt",
+        "url": "https://github.com/WongKinYiu/yolov7/releases/download/v0.1/yolov7.pt",
+        "md5": "495054a9170d74da374e329db294dd90",
+        "size_mb": 72.1
+      }
+    ],
+    "error": null
+  }
+}

@@ -1,0 +1,4 @@
+codec,median_w,p90_w,n,share_below_thr,thr_w,verdict
+AV1_SVT,0.0,0.043138148045260616,120,1.0,2.0,B1 CORRIGÉ (net < seuil)
+H264,0.0,0.0735681271206532,120,1.0,2.0,B1 CORRIGÉ (net < seuil)
+HEVC,0.0,0.05613425927814586,120,1.0,2.0,B1 CORRIGÉ (net < seuil)

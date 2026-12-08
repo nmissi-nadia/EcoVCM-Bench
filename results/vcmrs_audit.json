@@ -1,0 +1,300 @@
+{
+ "components": {
+  "pre": [
+   "EncFormatAdapter",
+   "EncDetectDarkScene",
+   "EncTemporalDownsampling",
+   "EncChromaAnalysis",
+   "EncSpatialDownsampling",
+   "EncSpatialRetargeting",
+   "EncSpatialScaleAdjust",
+   "EncBitDepthTruncation",
+   "EncChromaRemoval"
+  ],
+  "post": [
+   "DecNeuralNetworkBitDepthRestoration",
+   "DecSpatialResampling",
+   "DecSpatialRestoration",
+   "DecChromaSynthesis",
+   "DecTemporalSynthesis",
+   "DecBitDepthRestoration",
+   "DecFormatAdapter"
+  ]
+ },
+ "weights_present": [],
+ "weights_missing": [
+  {
+   "fichier": ".torchscript.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/models/export.py"
+   ]
+  },
+  {
+   "fichier": "NNBitDepthRestoration.pth",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/DecNeuralNetworkBitDepthRestoration/decoder_neural_network_bit_depth_restoration.py"
+   ]
+  },
+  {
+   "fichier": "NNBitDepthRestoration_prequantized.pth",
+   "cité_dans": [
+    "dependencies.ini"
+   ]
+  },
+  {
+   "fichier": "X-101-32x8d.pkl",
+   "cité_dans": [
+    "vcmrs/EncSpatialRetargeting/config/COCO-Detection/faster_rcnn_X_101_32x8d_FPN_3x.yaml"
+   ]
+  },
+  {
+   "fichier": "_best.pth",
+   "cité_dans": [
+    "vcmrs/Utils/logger.py"
+   ]
+  },
+  {
+   "fichier": "_lite.pt",
+   "cité_dans": [
+    "vcmrs/EncSpatialRetargeting/Towards_Realtime_MOT/utils/utils.py"
+   ]
+  },
+  {
+   "fichier": "_lr_scheduler.pth",
+   "cité_dans": [
+    "vcmrs/Utils/logger.py"
+   ]
+  },
+  {
+   "fichier": "_optim.pth",
+   "cité_dans": [
+    "vcmrs/Utils/logger.py"
+   ]
+  },
+  {
+   "fichier": "_prequantized.pkl",
+   "cité_dans": [
+    "vcmrs/DecTemporalSynthesis/models_extrapolation/EFNet.py",
+    "vcmrs/DecTemporalSynthesis/models_extrapolation/model.py",
+    "vcmrs/DecTemporalSynthesis/models_interpolation/CodeIF.py"
+   ]
+  },
+  {
+   "fichier": "_prequantized.pth",
+   "cité_dans": [
+    "vcmrs/DecChromaSynthesis/network0_eccv16ycbcr.py",
+    "vcmrs/DecChromaSynthesis/network1_siggraph17ycbcr.py",
+    "vcmrs/DecNeuralNetworkBitDepthRestoration/decoder_neural_network_bit_depth_restoration.py"
+   ]
+  },
+  {
+   "fichier": "best.pt",
+   "cité_dans": [
+    "vcmrs/EncSpatialRetargeting/Towards_Realtime_MOT/utils/utils.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/train.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/utils/general.py"
+   ]
+  },
+  {
+   "fichier": "colorization_release_v2-9b330a0b.pth",
+   "cité_dans": [
+    "vcmrs/DecChromaSynthesis/network0_eccv16ycbcr.py"
+   ]
+  },
+  {
+   "fichier": "eccv16_ycbcr.pth",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/DecChromaSynthesis/network0_eccv16ycbcr.py"
+   ]
+  },
+  {
+   "fichier": "eccv16_ycbcr_prequantized.pth",
+   "cité_dans": [
+    "dependencies.ini"
+   ]
+  },
+  {
+   "fichier": "efnet.pkl",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/DecTemporalSynthesis/Extrapolation.py"
+   ]
+  },
+  {
+   "fichier": "efnet_prequantized.pkl",
+   "cité_dans": [
+    "dependencies.ini"
+   ]
+  },
+  {
+   "fichier": "flownet.pkl",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/DecTemporalSynthesis/models_interpolation/CodeIF.py"
+   ]
+  },
+  {
+   "fichier": "flownet_prequantized.pkl",
+   "cité_dans": [
+    "dependencies.ini"
+   ]
+  },
+  {
+   "fichier": "init.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/train.py"
+   ]
+  },
+  {
+   "fichier": "jde.1088x608.uncertainty.pt",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/EncSpatialRetargeting/encoder_spatial_retargeting.py"
+   ]
+  },
+  {
+   "fichier": "last.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/train.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/utils/aws/resume.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/utils/general.py"
+   ]
+  },
+  {
+   "fichier": "mars-small128.ckpt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/tools/freeze_model.py"
+   ]
+  },
+  {
+   "fichier": "model.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/detect.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/hubconf.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/test.py"
+   ]
+  },
+  {
+   "fichier": "model_final_68b088.pkl",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/EncSpatialRetargeting/rtg_processing.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/downsampling_based_detection.py"
+   ]
+  },
+  {
+   "fichier": "model_var.pkl",
+   "cité_dans": [
+    "vcmrs/Utils/logger.py"
+   ]
+  },
+  {
+   "fichier": "opt.weights",
+   "cité_dans": [
+    "vcmrs/EncSpatialRetargeting/Towards_Realtime_MOT/tracker/multitracker.py",
+    "vcmrs/EncSpatialRetargeting/rtg_processing.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/detect.py"
+   ]
+  },
+  {
+   "fichier": "resnet101.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/detect.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/detection_helpers.py"
+   ]
+  },
+  {
+   "fichier": "self.weights",
+   "cité_dans": [
+    "vcmrs/EncSpatialRetargeting/encoder_spatial_retargeting.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/utils/wandb_logging/wandb_utils.py"
+   ]
+  },
+  {
+   "fichier": "siggraph17-df00044c.pth",
+   "cité_dans": [
+    "vcmrs/DecChromaSynthesis/network1_siggraph17ycbcr.py"
+   ]
+  },
+  {
+   "fichier": "siggraph17_ycbcr.pth",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/DecChromaSynthesis/network1_siggraph17ycbcr.py"
+   ]
+  },
+  {
+   "fichier": "siggraph17_ycbcr_prequantized.pth",
+   "cité_dans": [
+    "dependencies.ini"
+   ]
+  },
+  {
+   "fichier": "torch.onnx",
+   "cité_dans": [
+    "vcmrs/DecChromaSynthesis/chroma_synthesizers.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/models/export.py"
+   ]
+  },
+  {
+   "fichier": "traced_model.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/utils/torch_utils.py"
+   ]
+  },
+  {
+   "fichier": "yolo7.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/train.py"
+   ]
+  },
+  {
+   "fichier": "yolor-csp-c.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/models/export.py"
+   ]
+  },
+  {
+   "fichier": "yolov7-d6.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/readme.md"
+   ]
+  },
+  {
+   "fichier": "yolov7-e6.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/readme.md"
+   ]
+  },
+  {
+   "fichier": "yolov7-e6e.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/readme.md"
+   ]
+  },
+  {
+   "fichier": "yolov7-w6.pt",
+   "cité_dans": [
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/readme.md"
+   ]
+  },
+  {
+   "fichier": "yolov7.pt",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/EncSpatialDownsampling/models/scale_factor_generator.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/detect.py"
+   ]
+  },
+  {
+   "fichier": "yolov7x.pt",
+   "cité_dans": [
+    "dependencies.ini",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/downsampling_based_tracking.py",
+    "vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking/readme.md"
+   ]
+  }
+ ]
+}

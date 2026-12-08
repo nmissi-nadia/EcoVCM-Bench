@@ -1,0 +1,10 @@
+{
+  "window_s": 20.0,
+  "reps": 3,
+  "n_windows": 9,
+  "seconds_core": 254,
+  "hours_core": 0.07,
+  "minutes_session_incl_setup_supposed": 9,
+  "provenance": "durées d'encodage MESURÉES en V7 ; surcoûts et 5 min d'installation/restauration SUPPOSÉS",
+  "note": "Aucune génération de GPU lourde : le GPU n'est utilisé qu'au repos et pour lire son compteur. Colab gratuit : pas de coût en argent ; compte en temps de session."
+}

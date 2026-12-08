@@ -12,7 +12,7 @@ Ce dépôt contient **uniquement la version finale (V12, run « T12 »)**. Les v
 |---|---|
 | Scripts communs de lancement et d'évaluation | `src/ecovcm8_cli.py` (une phase = une commande), `src/ecovcm8_runs.py`, `src/ecovcm8_lib.py` (AP50 maison, détecteur, encodage), `notebook/EcoVCM_Bench_v12.ipynb` (orchestration sur Colab) |
 | Versions, licences et configurations exactes des encodeurs | `docs/ENCODEURS.md` ; configuration : `src/ecovcm8_config.py` et `configs/` ; manifeste d'environnement du run : `results/environment_manifest_v8.json` (produit par le notebook) |
-| Logs bruts et tableau expérimental consolidé | `results/` (voir `results/README.md`) : **les résultats de T12 seront ajoutés quand le run sera terminé** |
+| Logs bruts et tableau expérimental consolidé | `results/` (voir `results/README.md`) : run T12 terminé le 2026-12-08, sans le dossier `detections/` (150 Mo) |
 | Scripts d'interpolation, de comparaison et de génération des figures | `src/ecovcm8_analysis.py` (interpolation log-débit, BD-rate PCHIP, iso-précision, inversions de gagnant, règle H), `src/ecovcm8_figures.py` (figures F1 à F13) |
 | README de reproduction | ce fichier |
 

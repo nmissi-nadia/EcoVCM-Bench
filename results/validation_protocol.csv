@@ -1,0 +1,9 @@
+controle,resultat,detail
+un seul détecteur (signature) dans toutes les lignes,OK,signatures : ['2c922e62']
+mêmes dimensions et nombre d'images pour tous les codecs d'une séquence,OK,
+images décodées = images sources,OK,
+aucune image redimensionnée après décodage,OK,
+tous les codecs de la grille ont au moins un résultat,OK,manquants : []
+grille baseline complète,OK,120/120 configurations
+débit principal = charge utile (<= conteneur),OK,
+aucun contexte CUDA pendant les étapes codec,OK,

@@ -1,0 +1,194 @@
+[12/08 11:07:06 main_decoder]: Start decoding...
+[12/08 11:07:06 main_decoder]: VCM bistream strucutre is on at decode stage 1.
+
+[12/08 11:07:06 main_decoder]: Read all bytes
+Parsing VCM units sample stream
+Parsing VCM NAL units
+Level idc =255 (max_luma_picture_size = 18446744073709551615)
+Parsing VCM NAL unit EOB
+Parsing VCM NAL unit SRD for 1
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Parsing VCM NAL unit PRD 0
+Writing restoration data
+Writing coded video data
+
+[12/08 11:07:06 main_decoder]: temporal_restoration_model_info=2, chroma_synthesis_model_info=2
+[12/08 11:07:06 main_decoder]: bitstream.frame_rate:30
+[12/08 11:07:06 main_decoder]: bitstream.inner_codec_pic_width:320
+[12/08 11:07:06 main_decoder]: bitstream.inner_codec_pic_height:180
+[12/08 11:07:06 main_decoder]: bitstream.inner_dec_pic_bitdepth:8
+[12/08 11:07:06 main_decoder]: bitstream.inner_dec_pic_chroma_format:1
+[12/08 11:07:06 main_decoder]: bitstream.output_pic_chroma_format:1
+[12/08 11:07:06 main_decoder]: bitstream.srd_vcm_dec_pic_color_space_idc:0
+[12/08 11:07:06 main_decoder]: bitstream.srd_output_img_padding_idx :0
+[12/08 11:07:06 main_decoder]: bitstream.OutputChromaFormat:420
+[12/08 11:07:06 main_decoder]: bitstream.OutputBitDepth:8
+[12/08 11:07:06 main_decoder]: bitstream.output_video_format:YUV
+[12/08 11:07:06 main_decoder]: bitstream.srd_picture_level_resolution_change_enable_flag:1
+[12/08 11:07:06 main_decoder]: overloaded OutputChromaFormat:420
+[12/08 11:07:06 main_decoder]: Picture 0
+  SPS0  PPS7  VCL0
+width 640
+height 360
+Picture 1
+  VCL16
+Picture 2
+  VCL8
+Picture 3
+  VCL4
+Picture 4
+  VCL2
+Picture 5
+  VCL1
+Picture 6
+  VCL3
+Picture 7
+  VCL6
+Picture 8
+  VCL5
+Picture 9
+  VCL7
+Picture 10
+  VCL12
+Picture 11
+  VCL10
+Picture 12
+  VCL9
+Picture 13
+  VCL11
+Picture 14
+  VCL14
+Picture 15
+  VCL13
+Picture 16
+  VCL15
+Picture 17
+  VCL20
+Picture 18
+  VCL18
+Picture 19
+  VCL17
+Picture 20
+  VCL19
+Picture 21
+  VCL22
+Picture 22
+  VCL21
+Picture 23
+  PPS5  VCL23
+
+[12/08 11:07:07 main_decoder]: 
+VVCSoftware: VTM Decoder Version 20.0 [Linux][GCC 13.3.0][64 bit] [SIMD=AVX2] 
+Warning: Level set to none, invalid or unknown value
+POC    0 LId:  0 TId: 0 ( IDR_N_LP, I-SLICE, QP 22 ) [DT  0.012] [L0] [L1] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   16 LId:  0 TId: 1 ( STSA, B-SLICE, QP 26 ) [DT  0.008] [L0 0] [L1 0c] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    8 LId:  0 TId: 2 ( TRAIL, B-SLICE, QP 26 ) [DT  0.007] [L0 0 16] [L1 16c 0] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    4 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 30 ) [DT  0.004] [L0 0 8 16] [L1 8c 16 0] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    2 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 31 ) [DT  0.004] [L0 0 4 8] [L1 4c 8 16 0] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    1 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.003] [L0 0] [L1 2c 4] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    3 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.003] [L0 2c 0] [L1 4 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    6 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 31 ) [DT  0.004] [L0 4c 2 0] [L1 8 16 4] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    5 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.003] [L0 4 0] [L1 6c 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    7 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 6c 4] [L1 8 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   12 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 30 ) [DT  0.003] [L0 8 4 0] [L1 16c 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   10 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 31 ) [DT  0.003] [L0 8 6 4 0] [L1 12c 16 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    9 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 8 4] [L1 10c 12] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   11 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 10c 8] [L1 12 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   14 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 31 ) [DT  0.003] [L0 12c 10 8 0] [L1 16 12] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   13 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.003] [L0 12 8] [L1 14c 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   15 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 14c 12] [L1 16 14] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   20 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 30 ) [DT  0.003] [L0 16 8 0] [L1 16c 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   18 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 31 ) [DT  0.003] [L0 16 8 0] [L1 20c 16 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   17 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 16 8] [L1 18c 20] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   19 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 18c 16] [L1 20 18] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   22 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 31 ) [DT  0.002] [L0 20 16 0] [L1 18c 20 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   21 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.002] [L0 20 16] [L1 22c 20] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   23 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 33 ) [DT  0.007] [L0 22(0.71x, 0.71x) 20(0.71x, 0.71x)] [L1 22(0.71x, 0.71x) 20(0.71x, 0.71x)] [:,(unk)] 
+
+ Total Time:        0.241 sec.
+
+[12/08 11:07:07 main_decoder]: [tmpnj5vptg4] Inner decoding done. Time = 0.382671(s)
+[12/08 11:07:07 main_decoder]: Post-inner processing file: /content/ecovcm_run_v8_T12/work/vcmrs/uav0000013_01073_v__VCMRS-combined__pcombined_tools__quality25__aac2a7de/bitstream/source.bin
+[EcoVCM] Skipping bypassed component before import: DecNeuralNetworkBitDepthRestoration
+[12/08 11:07:07 main_decoder]: ==========================================================decoder spatial resampling process start!==================================================================================
+[12/08 11:07:12 main_decoder]: SR process at 0: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 1: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 2: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 3: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 4: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 5: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 6: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 7: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 8: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 9: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 10: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 11: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 12: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 13: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 14: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 15: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 16: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 17: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 18: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 19: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 20: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 21: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 22: 320x180->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: SR process at 23: 448x252->640x360 (not cropped)
+[12/08 11:07:12 main_decoder]: 12tap/6tap sr process was applied. Time: 5.03361439704895
+[EcoVCM] Skipping bypassed component before import: DecSpatialRestoration
+[12/08 11:07:13 main_decoder]: ######decoder chroma_synthesis process###########
+[12/08 11:07:13 main_decoder]: VCMRS Chroma Synthesis decoding: num_paramsets: 24
+[12/08 11:07:13 main_decoder]: VCMRS Chroma Synthesis decoding: num_frames: 24
+[12/08 11:07:13 main_decoder]: network0_eccv16ycbcr: Loading prequantized model
+[12/08 11:07:13 main_decoder]: network1_siggraph17: Loading prequantized model
+[EcoVCM] Skipping bypassed component before import: DecTemporalSynthesis
+[12/08 11:07:14 main_decoder]: ==========================================================decoder bit_depth_restoration process start!==================================================================================
+[12/08 11:07:14 main_decoder]: ================================= complete bit depth restoration =================================
+[EcoVCM] Skipping bypassed component before import: DecFormatAdapter
+[12/08 11:07:14 main_decoder]: Decoding completed in 7.697936534881592 seconds

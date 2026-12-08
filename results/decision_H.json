@@ -1,0 +1,41 @@
+{
+  "regle": "docs/PREREGISTRATION_V8.md §1",
+  "par_definition": {
+    "iso-precision": {
+      "n_sequences": 9,
+      "n_cellules": 21,
+      "verdict_H": "soutenue",
+      "couts": {
+        "time_codec_ms_img": {
+          "flip_share": 0.9523809523809523,
+          "ci_lo": 0.8888888888888888,
+          "ci_hi": 1.0,
+          "robuste_modele_cpu": null,
+          "critere_rempli": true
+        },
+        "time_total_ms_img": {
+          "flip_share": 0.9523809523809523,
+          "ci_lo": 0.8888888888888888,
+          "ci_hi": 1.0,
+          "robuste_modele_cpu": null,
+          "critere_rempli": true
+        },
+        "e_codec_j_img": {
+          "flip_share": 0.9523809523809523,
+          "ci_lo": 0.8888888888888888,
+          "ci_hi": 1.0,
+          "robuste_modele_cpu": true,
+          "critere_rempli": true
+        },
+        "e_total_j_img": {
+          "flip_share": 0.9523809523809523,
+          "ci_lo": 0.8888888888888888,
+          "ci_hi": 1.0,
+          "robuste_modele_cpu": true,
+          "critere_rempli": true
+        }
+      }
+    }
+  },
+  "avertissement": "La règle est appliquée telle qu'écrite ; elle ne dit pas POURQUOI il y a inversion (un encodeur plus lent mais plus économe en débit en produit presque toujours). À interpréter avec cette limite."
+}

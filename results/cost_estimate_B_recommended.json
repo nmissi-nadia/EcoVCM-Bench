@@ -1,0 +1,35 @@
+{
+  "profile": "B_recommended",
+  "n_sequences": 10,
+  "n_baseline_configs": 120,
+  "n_baseline_encode_tasks": 360,
+  "n_vcmrs_runs_incl_repeats": 120,
+  "seconds": {
+    "enc_s": 4365,
+    "dec_s": 4175,
+    "det_s": 672,
+    "vcmrs_s": 11537,
+    "idle_s": 280
+  },
+  "total_hours": 5.84,
+  "total_hours_baselines_only": 2.64,
+  "total_hours_vcmrs_only": 3.2,
+  "sessions_colab_needed_if_4h": 2,
+  "vcmrs_first_time_setup_min": 25.0,
+  "provenance": {
+    "measured_v7": {
+      "file": "V7 results/benchmark_results.csv + stage_detect.jsonl (MESURÉ en V7, Colab T4)",
+      "sha256": "5736c19a6ae536ef290224e71e0d780bab8d201eb54b12ca13bd38c85b78034e"
+    },
+    "assumed": {
+      "proc_overhead_s": 0.6,
+      "warmup_runs": 1,
+      "idle_measure_s_each": null,
+      "detector_load_s": 20.0,
+      "vcmrs_setup_min_first_time": 25.0,
+      "vcmrs_extra_overhead_s": 8.0,
+      "colab_session_usable_h": 4.0
+    },
+    "note": "Durées VCM-RS V7 = moyennes sur la grille V7 (QP 40) ; d'autres QP peuvent durer plus ou moins (SUPPOSÉ identique)."
+  }
+}

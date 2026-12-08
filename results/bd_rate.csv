@@ -1,0 +1,41 @@
+sequence,ref,codec,bd_rate_pct,statut
+uav0000013_01073_v,H264,AV1_SVT,-14.23830718032163,ok (plage d'AP 0.276–0.578)
+uav0000013_01073_v,H264,HEVC,2.612942367454041,ok (plage d'AP 0.276–0.581)
+uav0000013_01073_v,H264,VCMRS-VTM,-42.97316314796286,ok (plage d'AP 0.276–0.581)
+uav0000013_01073_v,H264,VCMRS-combined,,plages d'AP disjointes
+uav0000126_00001_v,H264,AV1_SVT,,ref: AP non monotone avec le débit
+uav0000126_00001_v,H264,HEVC,,ref: AP non monotone avec le débit
+uav0000126_00001_v,H264,VCMRS-VTM,,ref: AP non monotone avec le débit
+uav0000126_00001_v,H264,VCMRS-combined,,ref: AP non monotone avec le débit
+uav0000143_02250_v,H264,AV1_SVT,14.846249153395874,ok (plage d'AP 0.145–0.263)
+uav0000143_02250_v,H264,HEVC,16.584794985573236,ok (plage d'AP 0.145–0.262)
+uav0000143_02250_v,H264,VCMRS-VTM,-39.28859894835715,ok (plage d'AP 0.163–0.294)
+uav0000143_02250_v,H264,VCMRS-combined,,plages d'AP disjointes
+uav0000145_00000_v,H264,AV1_SVT,,ref: AP non monotone avec le débit
+uav0000145_00000_v,H264,HEVC,,ref: AP non monotone avec le débit
+uav0000145_00000_v,H264,VCMRS-VTM,,ref: AP non monotone avec le débit
+uav0000145_00000_v,H264,VCMRS-combined,,ref: AP non monotone avec le débit
+uav0000150_02310_v,H264,AV1_SVT,14.740045674239987,ok (plage d'AP 0.362–0.555)
+uav0000150_02310_v,H264,HEVC,19.049333339849394,ok (plage d'AP 0.362–0.567)
+uav0000150_02310_v,H264,VCMRS-VTM,-33.931543376426696,ok (plage d'AP 0.386–0.547)
+uav0000150_02310_v,H264,VCMRS-combined,,plages d'AP disjointes
+uav0000239_12336_v,H264,AV1_SVT,,ref: AP non monotone avec le débit
+uav0000239_12336_v,H264,HEVC,,ref: AP non monotone avec le débit
+uav0000239_12336_v,H264,VCMRS-VTM,,ref: AP non monotone avec le débit
+uav0000239_12336_v,H264,VCMRS-combined,,ref: AP non monotone avec le débit
+uav0000248_00001_v,H264,AV1_SVT,,test: AP non monotone avec le débit
+uav0000248_00001_v,H264,HEVC,-60.0833795814118,ok (plage d'AP 0.177–0.430)
+uav0000248_00001_v,H264,VCMRS-VTM,-77.58908729653062,ok (plage d'AP 0.177–0.413)
+uav0000248_00001_v,H264,VCMRS-combined,,test: AP non monotone avec le débit
+uav0000289_06922_v,H264,AV1_SVT,,ref: AP non monotone avec le débit
+uav0000289_06922_v,H264,HEVC,,ref: AP non monotone avec le débit
+uav0000289_06922_v,H264,VCMRS-VTM,,ref: AP non monotone avec le débit
+uav0000289_06922_v,H264,VCMRS-combined,,ref: AP non monotone avec le débit
+uav0000316_01288_v,H264,AV1_SVT,-22.45753238821183,ok (plage d'AP 0.236–0.413)
+uav0000316_01288_v,H264,HEVC,-4.059706146413133,ok (plage d'AP 0.162–0.400)
+uav0000316_01288_v,H264,VCMRS-VTM,-58.28808148618927,ok (plage d'AP 0.267–0.413)
+uav0000316_01288_v,H264,VCMRS-combined,-58.51098736567143,ok (plage d'AP 0.162–0.292)
+uav0000366_00001_v,H264,AV1_SVT,-21.734576800704176,ok (plage d'AP 0.516–0.630)
+uav0000366_00001_v,H264,HEVC,,test: AP non monotone avec le débit
+uav0000366_00001_v,H264,VCMRS-VTM,,test: AP non monotone avec le débit
+uav0000366_00001_v,H264,VCMRS-combined,-67.82611277237282,ok (plage d'AP 0.477–0.591)

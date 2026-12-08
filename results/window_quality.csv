@@ -1,0 +1,11 @@
+codec,mean,count,stage
+AV1_SVT,1.0,120,enc
+H264,1.0,120,enc
+HEVC,1.0,120,enc
+VCMRS-VTM,1.0,40,enc
+VCMRS-combined,0.975,40,enc
+AV1_SVT,1.0,120,dec
+H264,1.0,120,dec
+HEVC,1.0,120,dec
+VCMRS-VTM,0.0,40,dec
+VCMRS-combined,0.7,40,dec

@@ -1,0 +1,4 @@
+codec,share_identical_bitstream,count
+AV1_SVT,1.0,80
+H264,1.0,80
+HEVC,1.0,80

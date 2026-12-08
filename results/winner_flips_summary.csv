@@ -1,0 +1,9 @@
+definition,cost,flip_share,ci_lo,ci_hi,n_cells,n_sequences
+iso-precision,time_total_ms_img,0.9523809523809523,0.8888888888888888,1.0,21,9
+iso-precision,time_codec_ms_img,0.9523809523809523,0.8888888888888888,1.0,21,9
+iso-precision,e_total_j_img,0.9523809523809523,0.8888888888888888,1.0,21,9
+iso-precision,e_codec_j_img,0.9523809523809523,0.8888888888888888,1.0,21,9
+iso-precision,e_total_j_img_lo,0.9047619047619048,0.8148148148148148,1.0,21,9
+iso-precision,e_total_j_img_hi,0.9523809523809523,0.8888888888888888,1.0,21,9
+iso-precision,e_codec_j_img_lo,0.9523809523809523,0.8888888888888888,1.0,21,9
+iso-precision,e_codec_j_img_hi,0.9523809523809523,0.8888888888888888,1.0,21,9

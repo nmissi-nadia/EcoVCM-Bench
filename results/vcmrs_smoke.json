@@ -1,0 +1,18 @@
+{
+  "inner_codec_only": {
+    "ok": true,
+    "failure": null,
+    "hints": [],
+    "psnr_y_db": 28.93571153615189,
+    "quality": 40,
+    "sequence": "uav0000145_00000_v"
+  },
+  "combined_tools": {
+    "ok": true,
+    "failure": null,
+    "hints": [],
+    "psnr_y_db": 24.47248688082648,
+    "quality": 40,
+    "sequence": "uav0000145_00000_v"
+  }
+}

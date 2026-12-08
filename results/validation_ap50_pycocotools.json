@@ -1,0 +1,26 @@
+{
+  "sequence": "uav0000145_00000_v",
+  "tag": "ref_source_yuv_uav0000145_00000_v",
+  "ap50_maison": 0.43645318312185605,
+  "ap50_coco_moyenne_classes": 0.43751683931949437,
+  "par_classe": {
+    "bus": {
+      "maison": 0.3333333333333333,
+      "coco": 0.33663366336633666,
+      "ecart_abs": 0.0033003300330033403
+    },
+    "car": {
+      "maison": 0.9562315588294503,
+      "coco": 0.9558127530810343,
+      "ecart_abs": 0.0004188057484160179
+    },
+    "person": {
+      "maison": 0.01979465720278461,
+      "coco": 0.02010410151111206,
+      "ecart_abs": 0.00030944430832745284
+    }
+  },
+  "ecart_abs_moyen_par_classe": 0.0013428600299156036,
+  "critere_propose": 0.02,
+  "verdict": "dans le critère proposé"
+}

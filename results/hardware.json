@@ -1,0 +1,14 @@
+{
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "logical_cpus": 2,
+  "cpu": [
+    "Intel(R) Xeon(R) CPU @ 2.00GHz"
+  ],
+  "gpu": [
+    "Tesla T4, 580.82.07, 15360 MiB, P8"
+  ],
+  "ram_total_gb": 12.67,
+  "ram_available_gb": 9.96,
+  "disk_free_gb": 232.8
+}

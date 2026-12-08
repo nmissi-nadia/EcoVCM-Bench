@@ -1,0 +1,53 @@
+{
+  "statut": "ESTIMÉ (CPU imposé × durée ; GPU = NVML net du repos de l'état) — secondaire, non utilisé pour conclure",
+  "sequence": "uav0000145_00000_v",
+  "threads": 2,
+  "cc_cpu_power_imposed_w": 16.0,
+  "window_s_requested": 20.0,
+  "reps": 3,
+  "codecarbon": {
+    "codecarbon_version": "3.3.3",
+    "cpu_tracking_mode": "cpu_load",
+    "cpu_tdp_w": 16.0,
+    "gpu_tracked": true,
+    "ram_tracked": true,
+    "tracking_mode": "machine",
+    "force_cpu_power_w": 16.0,
+    "measure_power_secs": 1.0
+  },
+  "criteres_ecrits_avant_calcul": {
+    "C1_gpu_net_agreement": "|P_gpu_net(CodeCarbon) − P_gpu_net(nous)| <= 1,0 W dans toutes les fenêtres (les deux lisent NVML ; contrôle d'implémentation)",
+    "C2_windows": "100 % des fenêtres >= 0,9 × 20 s",
+    "C3_cc_cpu_nonzero": "énergie CPU CodeCarbon > 0 dans 100 % des fenêtres (défaut de V7 : zéro en mode cpu_load)",
+    "C4_info_only": "ratio énergie CPU CodeCarbon / énergie CPU modélisée par codec = information (≈ taux d'occupation des cœurs), sans seuil"
+  },
+  "verdicts": {
+    "C1": true,
+    "C2": true,
+    "C3": true
+  },
+  "par_codec": [
+    {
+      "codec": "AV1_SVT",
+      "ratio_cc_cpu_over_ours": 1.3466,
+      "cpu_utilisation": 0.8014,
+      "cc_ram_j_median": 13.8344,
+      "max_abs_gpu_net_diff_w": 0.0
+    },
+    {
+      "codec": "H264",
+      "ratio_cc_cpu_over_ours": 1.2612,
+      "cpu_utilisation": 0.7133,
+      "cc_ram_j_median": 4.825,
+      "max_abs_gpu_net_diff_w": 0.0
+    },
+    {
+      "codec": "HEVC",
+      "ratio_cc_cpu_over_ours": 1.1832,
+      "cpu_utilisation": 0.7644,
+      "cc_ram_j_median": 6.6959,
+      "max_abs_gpu_net_diff_w": 0.0
+    }
+  ],
+  "lecture": "Avec une puissance CPU imposée, CodeCarbon donne P_imposée × durée ; notre modèle donne W/cœur × secondes-CPU. Le rapport reflète donc surtout le taux d'occupation des cœurs. Ce contrôle ne rend PAS l'énergie CPU mesurée : RAPL reste illisible sous Colab."
+}

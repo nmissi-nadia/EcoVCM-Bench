@@ -1,0 +1,18 @@
+{
+  "EncFormatAdapter": [],
+  "DecFormatAdapter": [],
+  "DecChromaSynthesis": [],
+  "EncChromaAnalysis": [],
+  "EncChromaRemoval": [],
+  "DecBitDepthRestoration": [],
+  "EncBitDepthTruncation": [],
+  "DecTemporalSynthesis": [],
+  "EncTemporalDownsampling": [],
+  "DecSpatialResampling": [],
+  "EncSpatialDownsampling": [],
+  "DecSpatialRestoration": [],
+  "EncSpatialRetargeting": [],
+  "EncSpatialScaleAdjust": [],
+  "EncDetectDarkScene": [],
+  "DecNeuralNetworkBitDepthRestoration": []
+}

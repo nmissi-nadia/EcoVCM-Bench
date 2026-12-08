@@ -1,0 +1,107 @@
+[
+ {
+  "étape": "torch",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "outils de build + numpy<1.24",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "dépendances de base",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "compilation lap==0.5.13",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "compilation cython_bbox==0.1.5",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "requirements (Requirements.txt)",
+  "ok": false,
+  "fin_log": "                                           ^~~~~~~~~~~~~~~~~~~\n         zmq/backend/cython/context.c:4124:25: warning: ‘_PyUnicode_get_wstr_length’ is deprecated [-Wdeprecated-declarations]\n          4124 |                         (PyUnicode_GET_SIZE(**argname) != PyUnicode_GET_SIZE(key)) ? 1 :\n               |                         ^\n         /root/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/include/python3.10/cpython/unicodeobject.h:446:26: note: declared here\n           446 | static inline Py_ssize_t _PyUnicode_get_wstr_length(PyObject *op) {\n               |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~\n         error: Command '['cc', '-pthread', '-Wno-unused-result', '-Wsign-compare', '-Wunreachable-code', '-DNDEBUG', '-g', '-fwrapv', '-O3', '-Wall', '-O3', '-fstack-protector', '-fstack-clash-protection', '-U_FORTIFY_SOURCE', '-D_FORTIFY_SOURCE=2', '-fno-omit-frame-pointer', '-mno-omit-leaf-frame-pointer', '-fPIC', '-fPIC', '-DHAVE_SYS_UN_H=1', '-I/usr/include/pgm-5.3', '-I/usr/include/libxml2', '-I/usr/include/x86_64-linux-gnu', '-Izmq/utils', '-Izmq/backend/cython', '-Izmq/devices', '-I/root/.cache/uv/builds-v0/.tmpZWPsvf/include', '-I/root/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/include/python3.10', '-c', 'zmq/backend/cython/context.c', '-o', 'build/temp.linux-x86_64-cpython-310/zmq/backend/cython/context.o']' returned non-zero exit status 1.\n\nhint: Build failures usually indicate a problem with the package or the build environment\n"
+ },
+ {
+  "étape": "  ligne pillow==9.5.0",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne bitstring==4.0.1",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne pyzmq==18.1.0",
+  "ok": false,
+  "fin_log": "                                           ^~~~~~~~~~~~~~~~~~~\n         zmq/backend/cython/context.c:4124:25: warning: ‘_PyUnicode_get_wstr_length’ is deprecated [-Wdeprecated-declarations]\n          4124 |                         (PyUnicode_GET_SIZE(**argname) != PyUnicode_GET_SIZE(key)) ? 1 :\n               |                         ^\n         /root/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/include/python3.10/cpython/unicodeobject.h:446:26: note: declared here\n           446 | static inline Py_ssize_t _PyUnicode_get_wstr_length(PyObject *op) {\n               |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~\n         error: Command '['cc', '-pthread', '-Wno-unused-result', '-Wsign-compare', '-Wunreachable-code', '-DNDEBUG', '-g', '-fwrapv', '-O3', '-Wall', '-O3', '-fstack-protector', '-fstack-clash-protection', '-U_FORTIFY_SOURCE', '-D_FORTIFY_SOURCE=2', '-fno-omit-frame-pointer', '-mno-omit-leaf-frame-pointer', '-fPIC', '-fPIC', '-DHAVE_SYS_UN_H=1', '-I/usr/include/pgm-5.3', '-I/usr/include/libxml2', '-I/usr/include/x86_64-linux-gnu', '-Izmq/utils', '-Izmq/backend/cython', '-Izmq/devices', '-I/root/.cache/uv/builds-v0/.tmpCUhUA5/include', '-I/root/.local/share/uv/python/cpython-3.10.22-linux-x86_64-gnu/include/python3.10', '-c', 'zmq/backend/cython/context.c', '-o', 'build/temp.linux-x86_64-cpython-310/zmq/backend/cython/context.o']' returned non-zero exit status 1.\n\nhint: Build failures usually indicate a problem with the package or the build environment\n"
+ },
+ {
+  "étape": "  ligne psutil==5.9.1",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne ptflops==0.6.9",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne tqdm==4.42.1",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne lapx==0.5.2",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne numba==0.57.1",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne seaborn>=0.11.0",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne scikit-image>=0.21.0",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne tensorflow-cpu==2.13.1",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "  ligne numpy==1.23.2",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "éditable vcmrs/EncTemporalDownsampling/models_for_interpolation/yolov7_deepsort_tracking",
+  "ok": true,
+  "fin_log": ""
+ },
+ {
+  "étape": "éditable .",
+  "ok": false,
+  "fin_log": "Using Python 3.10.22 environment at: vcmrs_venv\nerror: The build backend returned an error\n  cause: Call to `setuptools.build_meta:__legacy__.get_requires_for_build_editable` failed (exit status: 1)\n\n         [stderr]\n         Traceback (most recent call last):\n           File \"<string>\", line 14, in <module>\n           File \"/root/.cache/uv/builds-v0/.tmpRssuRs/lib/python3.10/site-packages/setuptools/build_meta.py\", line 481, in get_requires_for_build_editable\n             return self.get_requires_for_build_wheel(config_settings)\n           File \"/root/.cache/uv/builds-v0/.tmpRssuRs/lib/python3.10/site-packages/setuptools/build_meta.py\", line 333, in get_requires_for_build_wheel\n             return self._get_build_requires(config_settings, requirements=[])\n           File \"/root/.cache/uv/builds-v0/.tmpRssuRs/lib/python3.10/site-packages/setuptools/build_meta.py\", line 301, in _get_build_requires\n             self.run_setup()\n           File \"/root/.cache/uv/builds-v0/.tmpRssuRs/lib/python3.10/site-packages/setuptools/build_meta.py\", line 520, in run_setup\n             super().run_setup(setup_script=setup_script)\n           File \"/root/.cache/uv/builds-v0/.tmpRssuRs/lib/python3.10/site-packages/setuptools/build_meta.py\", line 317, in run_setup\n             exec(code, locals())  # noqa: S102 # exec is intentional here\n           File \"<string>\", line 6, in <module>\n         ModuleNotFoundError: No module named 'pip'\n"
+ },
+ {
+  "étape": "re-figeage numpy/pillow",
+  "ok": true,
+  "fin_log": ""
+ }
+]

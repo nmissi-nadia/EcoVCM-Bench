@@ -1,0 +1,42 @@
+{
+  "validated_by_group": true,
+  "variante": "T12 : grille recalibrée avec le détecteur yolov8x_dronefreak, règle fixe de T10 (docs/AMENDEMENT_V12_DETECTEUR.md)",
+  "h264": [
+    20,
+    24,
+    28,
+    36
+  ],
+  "hevc": [
+    24,
+    32,
+    36,
+    40
+  ],
+  "av1": [
+    36,
+    42,
+    54,
+    63
+  ],
+  "vcmrs_qualities": [
+    25,
+    30,
+    35,
+    40
+  ],
+  "sequences_dev": [
+    "uav0000273_00001_v",
+    "uav0000352_05980_v"
+  ],
+  "split_dev": "VisDrone2019-VID-train",
+  "detecteur": {
+    "MODEL_WEIGHTS": "/content/ecovcm_run_v8_T12/models/yolov8x_dronefreak.pt",
+    "CLASS_MODE": "visdrone6",
+    "IMGSZ": 1280,
+    "DETECTOR_NAME": "yolov8x_dronefreak"
+  },
+  "note": "QP VCM-RS non calibrés (a priori)",
+  "reutilisee_depuis": "calibration sur Drive : calibration_report_T12.csv",
+  "confirmee_par": "GO = True (cellule 3)"
+}

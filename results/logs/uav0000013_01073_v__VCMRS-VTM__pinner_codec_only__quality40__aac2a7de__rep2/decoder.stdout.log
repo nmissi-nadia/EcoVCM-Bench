@@ -1,0 +1,140 @@
+[12/08 12:10:05 main_decoder]: Start decoding...
+[12/08 12:10:05 main_decoder]: VCM bistream strucutre is on at decode stage 1.
+
+[12/08 12:10:05 main_decoder]: Read all bytes
+Parsing VCM units sample stream
+Parsing VCM NAL units
+Level idc =255 (max_luma_picture_size = 18446744073709551615)
+Parsing VCM NAL unit EOB
+Parsing VCM NAL unit SRD for 1
+Writing restoration data
+Writing coded video data
+
+[12/08 12:10:05 main_decoder]: temporal_restoration_model_info=2, chroma_synthesis_model_info=2
+[12/08 12:10:05 main_decoder]: bitstream.frame_rate:30
+[12/08 12:10:05 main_decoder]: bitstream.inner_codec_pic_width:640
+[12/08 12:10:05 main_decoder]: bitstream.inner_codec_pic_height:360
+[12/08 12:10:05 main_decoder]: bitstream.inner_dec_pic_bitdepth:8
+[12/08 12:10:05 main_decoder]: bitstream.inner_dec_pic_chroma_format:1
+[12/08 12:10:05 main_decoder]: bitstream.output_pic_chroma_format:1
+[12/08 12:10:05 main_decoder]: bitstream.srd_vcm_dec_pic_color_space_idc:0
+[12/08 12:10:05 main_decoder]: bitstream.srd_output_img_padding_idx :0
+[12/08 12:10:05 main_decoder]: bitstream.OutputChromaFormat:420
+[12/08 12:10:05 main_decoder]: bitstream.OutputBitDepth:8
+[12/08 12:10:05 main_decoder]: bitstream.output_video_format:YUV
+[12/08 12:10:05 main_decoder]: bitstream.srd_picture_level_resolution_change_enable_flag:0
+[12/08 12:10:05 main_decoder]: overloaded OutputChromaFormat:420
+[12/08 12:10:05 main_decoder]: Picture 0
+  SPS0  PPS0  VCL0
+width 640
+height 360
+Picture 1
+  VCL16
+Picture 2
+  VCL8
+Picture 3
+  VCL4
+Picture 4
+  VCL2
+Picture 5
+  VCL1
+Picture 6
+  VCL3
+Picture 7
+  VCL6
+Picture 8
+  VCL5
+Picture 9
+  VCL7
+Picture 10
+  VCL12
+Picture 11
+  VCL10
+Picture 12
+  VCL9
+Picture 13
+  VCL11
+Picture 14
+  VCL14
+Picture 15
+  VCL13
+Picture 16
+  VCL15
+Picture 17
+  VCL20
+Picture 18
+  VCL18
+Picture 19
+  VCL17
+Picture 20
+  VCL19
+Picture 21
+  VCL22
+Picture 22
+  VCL21
+Picture 23
+  VCL23
+
+[12/08 12:10:06 main_decoder]: 
+VVCSoftware: VTM Decoder Version 20.0 [Linux][GCC 13.3.0][64 bit] [SIMD=AVX2] 
+Warning: Level set to none, invalid or unknown value
+POC    0 LId:  0 TId: 0 ( IDR_N_LP, I-SLICE, QP 37 ) [DT  0.025] [L0] [L1] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   16 LId:  0 TId: 1 ( STSA, B-SLICE, QP 43 ) [DT  0.014] [L0 0] [L1 0c] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    8 LId:  0 TId: 2 ( TRAIL, B-SLICE, QP 44 ) [DT  0.011] [L0 0 16] [L1 16c 0] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    4 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 46 ) [DT  0.011] [L0 0 8 16] [L1 8c 16 0] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    2 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 48 ) [DT  0.011] [L0 0 4 8] [L1 4c 8 16 0] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    1 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.009] [L0 0] [L1 2c 4] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    3 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.010] [L0 2c 0] [L1 4 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    6 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 48 ) [DT  0.011] [L0 4c 2 0] [L1 8 16 4] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    5 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.008] [L0 4 0] [L1 6c 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    7 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.007] [L0 6c 4] [L1 8 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   12 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 46 ) [DT  0.010] [L0 8c 4 0] [L1 16 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   10 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 48 ) [DT  0.010] [L0 8 6 4 0] [L1 12c 16 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC    9 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.008] [L0 8 4] [L1 10c 12] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   11 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.008] [L0 10c 8] [L1 12 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   14 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 48 ) [DT  0.010] [L0 12c 10 8 0] [L1 16 12] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   13 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.009] [L0 12 8] [L1 14c 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   15 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.008] [L0 14c 12] [L1 16 14] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   20 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 46 ) [DT  0.006] [L0 16 8 0] [L1 16c 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   18 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 48 ) [DT  0.006] [L0 16 8 0] [L1 20c 16 8] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   17 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.009] [L0 16 8] [L1 18c 20] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   19 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.008] [L0 18c 16] [L1 20 18] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   22 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 48 ) [DT  0.004] [L0 20 16 0] [L1 18c 20 16] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   21 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.007] [L0 20 16] [L1 22c 20] [:,(unk)] 
+Warning: Level set to none, invalid or unknown value
+POC   23 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 49 ) [DT  0.005] [L0 22 20] [L1 22c 20] [:,(unk)] 
+
+ Total Time:        0.416 sec.
+
+[12/08 12:10:06 main_decoder]: [tmpgh_8o6_k] Inner decoding done. Time = 0.595871(s)
+[12/08 12:10:06 main_decoder]: Post-inner processing file: /content/ecovcm_run_v8_T12/work/vcmrs_rep/uav0000013_01073_v__VCMRS-VTM__pinner_codec_only__quality40__aac2a7de_rep2/bitstream/source.bin
+[EcoVCM] Skipping bypassed component before import: DecNeuralNetworkBitDepthRestoration
+[EcoVCM] Skipping bypassed component before import: DecSpatialResampling
+[EcoVCM] Skipping bypassed component before import: DecSpatialRestoration
+[EcoVCM] Skipping bypassed component before import: DecChromaSynthesis
+[EcoVCM] Skipping bypassed component before import: DecTemporalSynthesis
+[EcoVCM] Skipping bypassed component before import: DecBitDepthRestoration
+[EcoVCM] Skipping bypassed component before import: DecFormatAdapter
+[12/08 12:10:06 main_decoder]: Decoding completed in 0.615426778793335 seconds

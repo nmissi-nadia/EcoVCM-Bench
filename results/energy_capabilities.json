@@ -1,0 +1,31 @@
+{
+  "capabilities": {
+    "gpu": "Tesla T4",
+    "gpu_energy_counter": true,
+    "gpu_power_sampling": true,
+    "gpu_pstate_readable": true,
+    "gpu_clock_readable": true,
+    "gpu_note": null,
+    "cpu_rapl_readable": false,
+    "cpu_note": "interface powercap absente (fréquent dans une VM)",
+    "cpu_model_w_per_core": 8.0,
+    "scope_gpu": "carte GPU uniquement (pas le système)",
+    "scope_cpu": "RAPL MESURÉ si lisible, sinon MODÈLE secondes-CPU × W/cœur",
+    "codecarbon": {
+      "enabled": false
+    }
+  },
+  "idle_last": {
+    "idle_id": "idle_nocuda_1796680671",
+    "state": "nocuda",
+    "idle_seconds": 30.005780533000006,
+    "ts_utc": "2026-12-07T21:57:51Z",
+    "gpu_idle_w": 12.970067536553078,
+    "gpu_idle_w_sampled_mean": 13.11193545676846,
+    "gpu_pstate": 8,
+    "gpu_sm_clock_mean_mhz": 300.0,
+    "gpu_util_mean_pct": 0.0,
+    "cpu_idle_w": null,
+    "recheck": false
+  }
+}

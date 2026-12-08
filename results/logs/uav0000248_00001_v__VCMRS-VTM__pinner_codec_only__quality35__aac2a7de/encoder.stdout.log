@@ -1,0 +1,271 @@
+********************************
+args:FrozenNamespace(_frozen=False, output_dir='/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de', output_bitstream_fname='bitstream/{bname}.bin', output_recon_fname='recon/{bname}', output_frame_format='frame_{frame_idx:06d}.png', directory_as_video=False, input_prefix='', input_files=['/content/ecovcm_run_v8_T12/work/uav0000248_00001_v/source.yuv'], working_dir='/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de/tmp', SourceWidth=640, SourceHeight=360, InputBitDepth=8, OutputBitDepth=8, InputChromaFormat='420', OutputChromaFormat='420', InputYUVFullRange=False, FrameRate=30, FrameSkip=0, FramesToBeEncoded=24, IntraPeriod=32, Configuration='RandomAccess', quality=35, EncFormatAdapter='Bypass', DecFormatAdapter='Bypass', DecChromaSynthesis='Bypass', EncChromaAnalysis='Bypass', ChromaSynthesisMode='on', ChromaSynthesisDescriptorFile=None, ChromaSynthesisDescriptorMode='onthefly', EncChromaRemoval='Bypass', DecBitDepthRestoration='Bypass', EncBitDepthTruncation='Bypass', DecTemporalSynthesis='Bypass', EncTemporalDownsampling='Bypass', TemporalScale=4, TemporalResampleMethod=0, TemporalExtrapolationResampleNum=2, TemporalExtrapolationPredictNum=2, InterpolationControlEnableFlag=0, TemporalInterpolationDownsamplingAdaptiveFlag=0, TemporalInterpolationDownsamplingAdaptiveMethod='', TemporalAdaptiveThrs_iou=0.5, TemporalAdaptiveThrs_similarity=0.5, TemporalAdaptiveThrs_max_pic_in_gos=8, TemporalDescriptorRBT=None, TemporalDescriptorRBD=None, TemporalDescriptorMode='load', DecSpatialResampling='Bypass', EncSpatialDownsampling='Bypass', DecSpatialRestoration='Bypass', EncSpatialRetargeting='Bypass', EncSpatialScaleAdjust='Bypass', InnerCodec='VTM', IntraCodec='LIC', BitTruncationRestorationWidthThreshold=1920, BitTruncationRestorationHeightThreshold=1080, SpatialRetargetingRoIGenerationNetwork='faster_rcnn_X_101_32x8d_FPN_3x', SpatialRetargetingRoIDescriptorFile=None, SpatialRetargetingRoIDescriptorMode='load', SpatialRetargetingRoIAccumulationPeriod=0, SpatialRetargetingRoIAccumulationWindowExtension=0, SpatialRetargetingBackgroundFilter=0.0, SpatialRetargetingBackgroundScale=15, SpatialRetargetingMode=['sequence'], SpatialRetargetingMaxNumRoIs=11, SpatialRetargetingRoIAdaptiveMarginDilation=0, SpatialRetargetingRoIAdaptivePreMergeScaling=1, SpatialRetargetingRoIInflation='auto', SpatialResamplingDescriptorMode='NoDescriptor', SpatialResamplingDescriptor=None, VCMBitStructOn=1, EncDetectDarkScene='Bypass', DarkSceneRatioThreshold=0.7, DarkLumaBoundaryRatio=0.25, BitTruncationLumaEnhancement=1, BitTruncationLumaContrastEnhancementThresholdRatio=1, DecNeuralNetworkBitDepthRestoration='Bypass', SceneChangeHandling=0, SceneChangeHandlingDescriptorFile=None, VCMLevel='None', VVCLevel='None', TemporalRestorationModelInfo=2, ChromaSynthesisModelInfo=2, logfile='', debug=False, debug_skip_vtm=False, debug_source_checksum=False, verbose_intermediate_md5=False, num_workers=1, cvc_dir='/content/vcmrs_clean_repo/VCM-RS-clean/vcmrs/InnerCodec/VTM', chunk_mode='single', ffmpeg='ffmpeg')
+[12/08 09:04:29 main_encoder]: Start encoding...
+[12/08 09:04:29 main_encoder]: Input arguments: 
+[12/08 09:04:29 main_encoder]: {'BitTruncationLumaContrastEnhancementThresholdRatio': 1,
+ 'BitTruncationLumaEnhancement': 1,
+ 'BitTruncationRestorationHeightThreshold': 1080,
+ 'BitTruncationRestorationWidthThreshold': 1920,
+ 'ChromaSynthesisDescriptorFile': None,
+ 'ChromaSynthesisDescriptorMode': 'onthefly',
+ 'ChromaSynthesisMode': 'on',
+ 'ChromaSynthesisModelInfo': 2,
+ 'Configuration': 'RandomAccess',
+ 'DarkLumaBoundaryRatio': 0.25,
+ 'DarkSceneRatioThreshold': 0.7,
+ 'DecBitDepthRestoration': 'Bypass',
+ 'DecChromaSynthesis': 'Bypass',
+ 'DecFormatAdapter': 'Bypass',
+ 'DecNeuralNetworkBitDepthRestoration': 'Bypass',
+ 'DecSpatialResampling': 'Bypass',
+ 'DecSpatialRestoration': 'Bypass',
+ 'DecTemporalSynthesis': 'Bypass',
+ 'EncBitDepthTruncation': 'Bypass',
+ 'EncChromaAnalysis': 'Bypass',
+ 'EncChromaRemoval': 'Bypass',
+ 'EncDetectDarkScene': 'Bypass',
+ 'EncFormatAdapter': 'Bypass',
+ 'EncSpatialDownsampling': 'Bypass',
+ 'EncSpatialRetargeting': 'Bypass',
+ 'EncSpatialScaleAdjust': 'Bypass',
+ 'EncTemporalDownsampling': 'Bypass',
+ 'FrameRate': 30,
+ 'FrameSkip': 0,
+ 'FramesToBeEncoded': 24,
+ 'InnerCodec': 'VTM',
+ 'InputBitDepth': 8,
+ 'InputChromaFormat': '420',
+ 'InputYUVFullRange': False,
+ 'InterpolationControlEnableFlag': 0,
+ 'IntraCodec': 'LIC',
+ 'IntraPeriod': 32,
+ 'OutputBitDepth': 8,
+ 'OutputChromaFormat': '420',
+ 'SceneChangeHandling': 0,
+ 'SceneChangeHandlingDescriptorFile': None,
+ 'SourceHeight': 360,
+ 'SourceWidth': 640,
+ 'SpatialResamplingDescriptor': None,
+ 'SpatialResamplingDescriptorMode': 'NoDescriptor',
+ 'SpatialRetargetingBackgroundFilter': 0.0,
+ 'SpatialRetargetingBackgroundScale': 15,
+ 'SpatialRetargetingMaxNumRoIs': 11,
+ 'SpatialRetargetingMode': ['sequence'],
+ 'SpatialRetargetingRoIAccumulationPeriod': 0,
+ 'SpatialRetargetingRoIAccumulationWindowExtension': 0,
+ 'SpatialRetargetingRoIAdaptiveMarginDilation': 0,
+ 'SpatialRetargetingRoIAdaptivePreMergeScaling': 1,
+ 'SpatialRetargetingRoIDescriptorFile': None,
+ 'SpatialRetargetingRoIDescriptorMode': 'load',
+ 'SpatialRetargetingRoIGenerationNetwork': 'faster_rcnn_X_101_32x8d_FPN_3x',
+ 'SpatialRetargetingRoIInflation': 'auto',
+ 'TemporalAdaptiveThrs_iou': 0.5,
+ 'TemporalAdaptiveThrs_max_pic_in_gos': 8,
+ 'TemporalAdaptiveThrs_similarity': 0.5,
+ 'TemporalDescriptorMode': 'load',
+ 'TemporalDescriptorRBD': None,
+ 'TemporalDescriptorRBT': None,
+ 'TemporalExtrapolationPredictNum': 2,
+ 'TemporalExtrapolationResampleNum': 2,
+ 'TemporalInterpolationDownsamplingAdaptiveFlag': 0,
+ 'TemporalInterpolationDownsamplingAdaptiveMethod': '',
+ 'TemporalResampleMethod': 0,
+ 'TemporalRestorationModelInfo': 2,
+ 'TemporalScale': 4,
+ 'VCMBitStructOn': 1,
+ 'VCMLevel': 'None',
+ 'VVCLevel': 'None',
+ '_frozen': False,
+ 'chunk_mode': 'single',
+ 'cvc_dir': '/content/vcmrs_clean_repo/VCM-RS-clean/vcmrs/InnerCodec/VTM',
+ 'debug': False,
+ 'debug_skip_vtm': False,
+ 'debug_source_checksum': False,
+ 'directory_as_video': False,
+ 'ffmpeg': 'ffmpeg',
+ 'input_files': ['/content/ecovcm_run_v8_T12/work/uav0000248_00001_v/source.yuv'],
+ 'input_prefix': '',
+ 'logfile': '',
+ 'num_workers': 1,
+ 'output_bitstream_fname': 'bitstream/{bname}.bin',
+ 'output_dir': '/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de',
+ 'output_frame_format': 'frame_{frame_idx:06d}.png',
+ 'output_recon_fname': 'recon/{bname}',
+ 'quality': 35,
+ 'verbose_intermediate_md5': False,
+ 'working_dir': '/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de/tmp'}
+encoder, truncation
+[12/08 09:04:29 main_encoder]: Pre-inner processing file: /content/ecovcm_run_v8_T12/work/uav0000248_00001_v/source.yuv
+[EcoVCM] Skipping bypassed component before import: EncFormatAdapter
+[EcoVCM] Skipping bypassed component before import: EncDetectDarkScene
+[EcoVCM] Skipping bypassed component before import: EncTemporalDownsampling
+[EcoVCM] Skipping bypassed component before import: EncChromaAnalysis
+[EcoVCM] Skipping bypassed component before import: EncSpatialDownsampling
+[EcoVCM] Skipping bypassed component before import: EncSpatialRetargeting
+[EcoVCM] Skipping bypassed component before import: EncSpatialScaleAdjust
+[EcoVCM] Skipping bypassed component before import: EncBitDepthTruncation
+[EcoVCM] Skipping bypassed component before import: EncChromaRemoval
+[12/08 09:04:29 main_encoder]: [source.yuv] Pre-inner processing done. Time = 0.000193834(s)
+[12/08 09:04:29 main_encoder]: processing video ...
+[12/08 09:04:29 main_encoder]: processing chunk 0: 0 - 23
+[12/08 09:04:29 main_encoder]: CVC encoding...
+[12/08 09:04:29 main_encoder]: ['/content/vcmrs_clean_repo/VCM-RS-clean/vcmrs/InnerCodec/VTM/bin/EncoderAppStatic', '-c', '/content/vcmrs_clean_repo/VCM-RS-clean/vcmrs/InnerCodec/VTM/cfg/encoder_randomaccess_vtm.cfg', '--InputFile=/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de/tmp/source.yuv/nnvvc_video/fallback_cvc_input_640x360.yuv', '--SourceWidth=640', '--SourceHeight=360', '--InputBitDepth=8', '--BitstreamFile=/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de/tmp/source.yuv/nnvvc_video/chunk_cvc_bs_0.bin', '--ReconFile=/content/ecovcm_run_v8_T12/work/vcmrs/uav0000248_00001_v__VCMRS-VTM__pinner_codec_only__quality35__aac2a7de/tmp/source.yuv/nnvvc_video/chunk_cvc_recon_0_640x360.yuv', '--FrameRate=30', '--IntraPeriod=32', '--FrameSkip=0', '--FramesToBeEncoded=24', '--QP=35', '--InternalBitDepth=10', '--ConformanceWindowMode=1', '--UpscaledOutput=2']
+[12/08 09:06:16 main_encoder]: 
+VVCSoftware: VTM Encoder Version 20.0 [Linux][GCC 13.3.0][64 bit] [SIMD=AVX2] 
+
+PROF is forcefully disabled when Affine is off 
+TOOL CFG: IBD:1 HAD:1 RDQ:1 RDQTS:1 RDpenalty:0 LQP:0 SQP:0 ASR:1 MinSearchWindow:96 RestrictMESampling:0 FEN:1 ECU:0 FDM:1 ESD:0 TransformSkip:1 TransformSkipFast:1 TransformSkipLog2MaxSize:5 ChromaTS:1 BDPCM:0 Tiles: 1x1 Slices: 1 MCTS:0 SAO:1 ALF:0 CCALF:0 MaxNumALFAPS 8 AlfapsIDShift 0 ConstantJointCbCrSignFlagWPP:0 WPB:0 PME:2  WaveFrontSynchro:0 WaveFrontSubstreams:1 ScalingList:0 TMVPMode:1  DQ:1  SignBitHidingFlag:0 RecalQP:0 
+TOOL CFG: LFNST:1 MMVD:0 Affine:0 PROF:0 SbTMVP:1 DualITree:1 IMV:1 BIO:0 LMChroma:1 HorCollocatedChroma:1 VerCollocatedChroma:0 MTS:0 SBT:0 ISP:0 SMVD:1 CompositeLTReference:0 Bcw:0 BcwFast:1 LADF:0 CIIP:1 Geo:1 AffineAmvr:1 AffineAmvrEncOpt:1 AffineAmvp:1 DMVR:1 MmvdDisNum:6 JointCbCr:1 ACT:0 PLT:0 IBC:0 HashME:0 WrapAround:0 VirtualBoundariesEnabledFlag:0 VirtualBoundariesPresentInSPSFlag:1 vertical virtual boundaries:[ ] horizontal virtual boundaries:[ ] Reshape:0 MRL:1 MIP:0 EncDbOpt:1 
+FAST TOOL CFG: LCTUFast:1 FastMrg:1 MaxMergeRdCandNumTotal:7 MergeRdCandQuotaRegular:4 MergeRdCandQuotaRegularSmallBlk:4 MergeRdCandQuotaSubBlk:2 MergeRdCandQuotaCiip:1 MergeRdCandQuotaGpm:8 PBIntraFast:1 IMV4PelFast:1 FastLFNST:0 AMaxBT:1 E0023FastEnc:1 ContentBasedFastQtbt:0 UseNonLinearAlfLuma:1 UseNonLinearAlfChroma:1 MaxNumAlfAlternativesChroma:8 TTFastSkip:31 TTFastSkipThr:1.075 FastLocalDualTree:1 RPR:0 TemporalFilter:4/4 SEI CTI:0 BIM:0 SEI FGC:0 SEI processing Order:0 
+
+
+ started @ Tue Dec  8 09:04:29 2026
+POC    0 LId:  0 TId: 0 ( IDR_N_LP, I-SLICE, QP 32 )     128776 bits [Y 33.5832 dB    U 42.2197 dB    V 41.4655 dB] [ET    35 ] [L0] [L1]
+POC   16 LId:  0 TId: 1 ( STSA, B-SLICE, QP 38 )       4368 bits [Y 32.1295 dB    U 42.3335 dB    V 41.4662 dB] [ET    11 ] [L0 0] [L1 0c]
+POC    8 LId:  0 TId: 2 ( TRAIL, B-SLICE, QP 38 )       2080 bits [Y 32.6424 dB    U 42.3410 dB    V 41.5490 dB] [ET     9 ] [L0 0 16] [L1 16c 0]
+POC    4 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 41 )        952 bits [Y 32.4575 dB    U 42.2543 dB    V 41.5261 dB] [ET     3 ] [L0 0 8 16] [L1 8c 16 0]
+POC    2 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 43 )        464 bits [Y 32.9889 dB    U 42.3239 dB    V 41.5947 dB] [ET     2 ] [L0 0 4 8] [L1 4c 8 16 0]
+POC    1 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        384 bits [Y 33.2055 dB    U 42.3004 dB    V 41.5690 dB] [ET     1 ] [L0 0] [L1 2c 4]
+POC    3 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        256 bits [Y 32.4870 dB    U 42.3276 dB    V 41.6187 dB] [ET     1 ] [L0 2c 0] [L1 4 8]
+POC    6 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 43 )        440 bits [Y 32.5626 dB    U 42.3061 dB    V 41.5593 dB] [ET     3 ] [L0 4c 2 0] [L1 8 16 4]
+POC    5 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        304 bits [Y 32.3480 dB    U 42.2523 dB    V 41.5166 dB] [ET     2 ] [L0 4 0] [L1 6c 8]
+POC    7 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        248 bits [Y 32.5713 dB    U 42.2958 dB    V 41.5962 dB] [ET     1 ] [L0 6c 4] [L1 8 16]
+POC   12 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 41 )       1280 bits [Y 31.9480 dB    U 42.4120 dB    V 41.5773 dB] [ET     4 ] [L0 8 4 0] [L1 16c 8]
+POC   10 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 43 )        504 bits [Y 31.9364 dB    U 42.3904 dB    V 41.6367 dB] [ET     2 ] [L0 8 6 4 0] [L1 12c 16 8]
+POC    9 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        240 bits [Y 32.1793 dB    U 42.3740 dB    V 41.5842 dB] [ET     1 ] [L0 8 4] [L1 10c 12]
+POC   11 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        264 bits [Y 31.8614 dB    U 42.4128 dB    V 41.6337 dB] [ET     1 ] [L0 10c 8] [L1 12 16]
+POC   14 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 43 )        384 bits [Y 31.9947 dB    U 42.4150 dB    V 41.5946 dB] [ET     3 ] [L0 12c 10 8 0] [L1 16 12]
+POC   13 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        384 bits [Y 31.8653 dB    U 42.4232 dB    V 41.5917 dB] [ET     1 ] [L0 12 8] [L1 14c 16]
+POC   15 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        360 bits [Y 31.9886 dB    U 42.4616 dB    V 41.5871 dB] [ET     1 ] [L0 14c 12] [L1 16 14]
+POC   20 LId:  0 TId: 3 ( TRAIL, B-SLICE, QP 41 )       1360 bits [Y 31.9920 dB    U 42.3486 dB    V 41.4587 dB] [ET     3 ] [L0 16 8 0] [L1 16c 8]
+POC   18 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 43 )        480 bits [Y 31.9874 dB    U 42.3704 dB    V 41.5734 dB] [ET     2 ] [L0 16 8 0] [L1 20c 16 8]
+POC   17 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        352 bits [Y 32.0493 dB    U 42.3742 dB    V 41.5178 dB] [ET     1 ] [L0 16 8] [L1 18c 20]
+POC   19 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        232 bits [Y 31.9558 dB    U 42.4123 dB    V 41.5891 dB] [ET     1 ] [L0 18c 16] [L1 20 18]
+POC   22 LId:  0 TId: 4 ( TRAIL, B-SLICE, QP 43 )        616 bits [Y 31.8496 dB    U 42.4011 dB    V 41.5006 dB] [ET     3 ] [L0 20 16 0] [L1 18c 20 16]
+POC   21 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        256 bits [Y 31.8854 dB    U 42.4164 dB    V 41.5057 dB] [ET     1 ] [L0 20 16] [L1 22c 20]
+POC   23 LId:  0 TId: 5 ( TRAIL, B-SLICE, QP 44 )        368 bits [Y 31.7579 dB    U 42.3930 dB    V 41.5162 dB] [ET     1 ] [L0 22 20] [L1 22c 20]
+
+LayerId  0
+	Total Frames |  Bitrate      Y-PSNR   U-PSNR   V-PSNR   YUV-PSNR 
+	24           a  181.6900     32.2595  42.3567  41.5553  33.7703  
+
+ finished @ Tue Dec  8 09:06:16 2026
+ Total Time:      101.395 sec. [user]      106.283 sec. [elapsed]
+
+[12/08 09:06:16 main_encoder]: 
+[12/08 09:06:16 main_encoder]: [source.yuv] CVC encoding done. Time = 106.283(s)
+[12/08 09:06:16 main_encoder]: =======================================
+[12/08 09:06:16 main_encoder]: Picture 0
+  SPS0  PPS0  VCL0
+Picture 1
+  VCL16
+Picture 2
+  VCL8
+Picture 3
+  VCL4
+Picture 4
+  VCL2
+Picture 5
+  VCL1
+Picture 6
+  VCL3
+Picture 7
+  VCL6
+Picture 8
+  VCL5
+Picture 9
+  VCL7
+Picture 10
+  VCL12
+Picture 11
+  VCL10
+Picture 12
+  VCL9
+Picture 13
+  VCL11
+Picture 14
+  VCL14
+Picture 15
+  VCL13
+Picture 16
+  VCL15
+Picture 17
+  VCL20
+Picture 18
+  VCL18
+Picture 19
+  VCL17
+Picture 20
+  VCL19
+Picture 21
+  VCL22
+Picture 22
+  VCL21
+Picture 23
+  VCL23
+
+[12/08 09:06:16 main_encoder]: VCM level IDC = 255
+[12/08 09:06:16 main_encoder]: VCM bistream strucutre is packed.
+
+[12/08 09:06:16 main_encoder]: Level idc = 255 (max_luma_picture_size =)18446744073709551615
+mode_info: TR = 2 CR =2
+Picture 0
+  SPS0  PPS0  VCL0
+Picture 1
+  VCL16
+Picture 2
+  VCL8
+Picture 3
+  VCL4
+Picture 4
+  VCL2
+Picture 5
+  VCL1
+Picture 6
+  VCL3
+Picture 7
+  VCL6
+Picture 8
+  VCL5
+Picture 9
+  VCL7
+Picture 10
+  VCL12
+Picture 11
+  VCL10
+Picture 12
+  VCL9
+Picture 13
+  VCL11
+Picture 14
+  VCL14
+Picture 15
+  VCL13
+Picture 16
+  VCL15
+Picture 17
+  VCL20
+Picture 18
+  VCL18
+Picture 19
+  VCL17
+Picture 20
+  VCL19
+Picture 21
+  VCL22
+Picture 22
+  VCL21
+Picture 23
+  VCL23
+
+[12/08 09:06:16 main_encoder]: [tmp] Inner encoding done. Time = 107.071(s)
+[12/08 09:06:16 main_encoder]: Post-inner processing file: /content/ecovcm_run_v8_T12/work/uav0000248_00001_v/source.yuv
+[12/08 09:06:17 main_encoder]: [DecNeuralNetworkBitDepthRestoration at decoder done]. Time = 0.146369(s)
+[12/08 09:06:17 main_encoder]: [DecSpatialResampling at decoder done]. Time = 0.114104(s)
+[12/08 09:06:17 main_encoder]: [DecSpatialRestoration at decoder done]. Time = 0.113513(s)
+[12/08 09:06:17 main_encoder]: [DecChromaSynthesis at decoder done]. Time = 0.113807(s)
+[12/08 09:06:17 main_encoder]: [DecTemporalSynthesis at decoder done]. Time = 0.113723(s)
+[12/08 09:06:17 main_encoder]: [DecBitDepthRestoration at decoder done]. Time = 0.113322(s)
+[12/08 09:06:17 main_encoder]: [DecFormatAdapter at decoder done]. Time = 0.113866(s)
+[12/08 09:06:17 main_encoder]: [source.yuv] Post-inner processing done. Time = 0.844349(s)
+[12/08 09:06:17 main_encoder]: Encoding completed in 107.9171371459961 seconds
