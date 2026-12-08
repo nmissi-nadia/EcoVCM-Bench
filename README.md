@@ -3,7 +3,7 @@
 Comparaison d'encodeurs **ouverts** (H.264 x264, HEVC x265, AV1 SVT-AV1) et de **VCM-RS** (logiciel de référence MPEG VCM, niveaux `inner_codec_only` et `combined_tools`) pour la détection d'objets sur vidéo de drone (VisDrone-VID), sur Google Colab (GPU T4).
 On mesure la précision machine (AP50), le débit, le temps et l'énergie de la chaîne complète (encodage + décodage + détection) avec un détecteur gelé.
 
-Auteures : Nadia Nmissi, Siham Elkhassal. Encadrant : Othmane Alaoui Fdili. Affiliation : LAPSSII / ESTS / Université Cadi Ayyad.
+Auteures : Nadia Nmissi ([nmissi-nadia](https://github.com/nmissi-nadia)), Siham Elkhassal ([siham-elkhassal](https://github.com/siham-elkhassal)). Encadrant : Othmane Alaoui Fdili. Affiliation : LAPSSII / ESTS / Université Cadi Ayyad.
 
 Ce dépôt contient **uniquement la version finale (V12, run « T12 »)**. Les versions précédentes ne sont pas dans l'arbre de travail.
 
