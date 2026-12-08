@@ -1,0 +1,76 @@
+{
+  "validated_by_group": true,
+  "variante": "litterale",
+  "h264": [
+    20,
+    24,
+    28,
+    32,
+    40,
+    44,
+    48,
+    51
+  ],
+  "hevc": [
+    20,
+    24,
+    28,
+    32,
+    40,
+    44,
+    48,
+    51
+  ],
+  "av1": [
+    30,
+    36,
+    42,
+    54,
+    58,
+    63
+  ],
+  "vcmrs_qualities": [
+    30,
+    35,
+    40,
+    45
+  ],
+  "sequences_dev": [
+    "uav0000273_00001_v",
+    "uav0000352_05980_v"
+  ],
+  "split_dev": "VisDrone2019-VID-train",
+  "note": "règle PREREGISTRATION_V8 §4 ; QP VCM-RS non calibrés (a priori)",
+  "grille_utilisee": {
+    "H264": [
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      51
+    ],
+    "HEVC": [
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      51
+    ],
+    "AV1_SVT": [
+      40,
+      46,
+      50,
+      54,
+      58,
+      63
+    ]
+  },
+  "grille_identique_a_la_decision": false,
+  "mode": "reprise : configuration gelée conservée"
+}

@@ -1,0 +1,27 @@
+{
+ "source": "V7 results/benchmark_results.csv + stage_detect.jsonl (MESURÉ en V7, Colab T4)",
+ "sha256_benchmark_results_csv": "5736c19a6ae536ef290224e71e0d780bab8d201eb54b12ca13bd38c85b78034e",
+ "enc_s_mean": {
+  "AV1_SVT": 1.3992,
+  "H264": 0.3589,
+  "HEVC": 0.5288,
+  "VCMRS-VTM": 87.5867,
+  "VCMRS-combined": 61.5317
+ },
+ "enc_s_max": {
+  "AV1_SVT": 2.5036,
+  "H264": 0.4819,
+  "HEVC": 0.9804,
+  "VCMRS-VTM": 117.4352,
+  "VCMRS-combined": 120.7363
+ },
+ "dec_s_mean": {
+  "AV1_SVT": 0.1369,
+  "H264": 0.1296,
+  "HEVC": 0.157,
+  "VCMRS-VTM": 4.3221,
+  "VCMRS-combined": 22.84
+ },
+ "detect_s_per_config_mean": 0.432,
+ "detect_s_per_config_max": 1.731
+}
