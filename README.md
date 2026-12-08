@@ -11,7 +11,7 @@ EcoVCM-Bench est un banc d'essai reproductible qui compare des encodeurs vidéo 
 | Encodeurs | x264, x265, SVT-AV1, VCM-RS (VTM seul, et outils combinés, partiels) |
 | Plateforme | Google Colab, GPU Tesla T4 |
 | Version | V12, run « T12 » du 8 décembre 2026 |
-| Auteures | Nadia Nmissi ([nmissi-nadia](https://github.com/nmissi-nadia)), Siham El khassal ([siham-elkhassal](https://github.com/siham-elkhassal)) |
+| Auteures | Nadia Nmissi ([nmissi-nadia](https://github.com/nmissi-nadia)), Siham Elkhassal ([siham-elkhassal](https://github.com/siham-elkhassal)) |
 | Encadrement | Othmane Alaoui Fdili |
 | Laboratoire | LAPSSII, École Supérieure de Technologie de Safi, Université Cadi Ayyad (Maroc) |
 
@@ -78,17 +78,9 @@ L'unité statistique est la **séquence** (n = 10). Les intervalles de confiance
 
 Tous les chiffres ci-dessous sont lus dans `results/` (voir `results/synthese_resultats.md` et `results/README.md`). Ils valent pour **ce** détecteur, **ces** 10 séquences de 24 images et cette plateforme.
 
-Rétention médiane de l'AP50 (en %) et débit médian (kb/s), par encodeur et par réglage, sur les 10 séquences (`results/benchmark_v8.csv`) :
+![Rétention de l'AP50 en fonction du débit](docs/img/retention_vs_debit.png)
 
-| Encodeur | Réglage 1 | Réglage 2 | Réglage 3 | Réglage 4 |
-|---|---|---|---|---|
-| H.264 (CRF 20, 24, 28, 36) | 94,3 % à 2131 | 90,4 % à 1191 | 83,3 % à 662 | 42,2 % à 219 |
-| HEVC (CRF 24, 32, 36, 40) | 92,6 % à 1359 | 70,4 % à 419 | 58,2 % à 228 | 40,0 % à 128 |
-| AV1 (CRF 36, 42, 54, 63) | 92,8 % à 976 | 82,9 % à 690 | 78,8 % à 373 | 45,0 % à 122 |
-| VCM-RS, VTM seul (quality 25, 30, 35, 40) | 92,0 % à 907 | 81,5 % à 419 | 64,9 % à 202 | 54,8 % à 101 |
-| VCM-RS, outils combinés, partiel (quality 25, 30, 35, 40) | 41,6 % à 127 | 32,8 % à 70 | 15,1 % à 39 | 2,5 % à 24 |
-
-Lecture : à environ 400 kb/s, VTM garde 81,5 % de la précision de la source, AV1 78,8 %, HEVC 70,4 %. H.264 demande 662 kb/s pour 83,3 %, et tombe à 42,2 % à 219 kb/s.
+*Rétention médiane de l'AP50 selon le débit médian, pour chaque encodeur et chaque réglage de qualité.*
 
 **Précision à débit égal.** L'encodeur VVC (VTM) de VCM-RS garde plus de précision que H.264 : écart d'AP50 de +0,075 (intervalle à 95 % : 0,041 à 0,110), et de +0,067 contre HEVC (0,030 à 0,102). AV1 devance H.264 de +0,042 (0,008 à 0,079), mais le test de Wilcoxon exact ne le confirme pas (p = 0,13). Les autres écarts ont un intervalle qui contient 0.
 
@@ -96,17 +88,11 @@ Lecture : à environ 400 kb/s, VTM garde 81,5 % de la précision de la source, A
 
 **Énergie : l'encodage change tout, la détection non.**
 
-Énergie médiane par image et par étape, en joules (GPU mesuré, CPU modélisé à 8 W par cœur : **estimations**) :
+![Énergie par étape](docs/img/energie_par_etape.png)
 
-| Encodeur | Encodage | Décodage | Détection |
-|---|---|---|---|
-| H.264 | 0,28 | 0,07 | 6,3 |
-| HEVC | 0,40 | 0,09 | 6,3 |
-| AV1 | 0,95 | 0,08 | 6,3 |
-| VCM-RS, VTM seul | 76,5 | 1,1 | 6,8 |
-| VCM-RS, outils combinés | 76,6 | 5,1 | 6,7 |
+*Énergie médiane par image et par étape. Le GPU est mesuré, le CPU est modélisé (8 W par cœur) : ce sont des estimations.*
 
-L'encodage de VCM-RS coûte environ 270 fois celui de H.264. La détection pèse environ 6,3 J par image avec les encodeurs classiques : elle représente 86 à 95 % de la chaîne pour les encodeurs classiques, et une part bien plus faible pour VCM-RS. Économiser du débit avec VTM coûte de l'ordre de 6 à 14 mJ par bit économisé par rapport à H.264, contre environ 23 µJ pour HEVC et 46 à 56 µJ pour AV1.
+L'encodage coûte en médiane 0,28 J par image pour H.264, 0,40 pour HEVC, 0,95 pour AV1 et environ 76 J pour VCM-RS. La détection pèse environ 6,3 J par image dans tous les cas : elle représente 86 à 95 % de la chaîne pour les encodeurs classiques, et une part bien plus faible pour VCM-RS. Économiser du débit avec VTM coûte de l'ordre de 6 à 14 mJ par bit économisé par rapport à H.264, contre environ 23 µJ pour HEVC et 46 à 56 µJ pour AV1.
 
 **Hypothèse H (inversion de gagnant) : « soutenue », mais à lire avec prudence.** Dans 95 % des 21 cellules iso-précision (9 séquences, intervalle 0,89 à 1,0), le gagnant en débit n'est pas le gagnant en coût. La règle ne dit pas pourquoi : un encodeur plus lent mais plus économe en débit produit presque toujours une inversion. Le résultat est donc en grande partie structurel.
 
@@ -118,6 +104,7 @@ flowchart LR
         S["src/<br/>moteur, analyse, figures"]
         N["notebook/<br/>orchestration Colab"]
         C["configs/<br/>grille calibrée, constantes de coût"]
+        SC["scripts/<br/>figures du README"]
         T["tests/<br/>plomberie, sans GPU"]
     end
     subgraph Documentation
@@ -129,6 +116,7 @@ flowchart LR
     N --> S
     C --> S
     S --> R
+    R --> SC
     D -. "règles écrites avant le calcul" .-> S
 ```
 
@@ -144,6 +132,7 @@ flowchart LR
 | `docs/` | préenregistrement, amendements, versions et licences des encodeurs, conformité à la consigne |
 | `results/` | résultats du run T12 (voir `results/README.md`) |
 | `tests/` | tests locaux de la plomberie, sans GPU |
+| `scripts/make_readme_figures.py` | régénère les deux figures de ce README |
 
 ## Reproduire le run
 
@@ -162,6 +151,22 @@ flowchart TB
 4. Mettre `GO = True` et relancer la cellule 3 : calibration de la grille sur 2 séquences de développement (15 à 25 minutes), puis configuration gelée.
 5. « Exécuter tout ». T12 a duré plus de 8 heures de GPU ; chaque phase est un processus séparé et reprend toute seule (point de reprise sur Drive).
 6. Sorties : `EcoVCM_V12_resultats_T12.zip`, `figures_V12_T12/` et `synthese_resultats_V12_T12.md` sur Drive.
+
+Pour régénérer les figures de ce README à partir des résultats : `python scripts/make_readme_figures.py` (pandas et matplotlib).
+
+**Tests locaux** (sans GPU, données synthétiques, détecteur factice) :
+
+```
+python3 tests/test_selection.py
+python3 tests/test_dev_split.py
+python3 tests/test_ccheck.py
+python3 tests/test_energy.py
+python3 tests/test_v11_extension.py
+python3 tests/test_e2e_synthetic.py
+python3 tests/test_notebook_v12.py
+```
+
+Ces tests vérifient la plomberie (phases, garde-fous, reprise). Ils ne vérifient ni la science, ni le vrai détecteur, ni VCM-RS réel, ni Colab.
 
 ## Protocole et garde-fous
 
